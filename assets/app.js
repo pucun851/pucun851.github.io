@@ -117,7 +117,7 @@
       const segments = Math.max(5, Math.min(13, Math.round(distance / 12)));
       const main = makeJaggedPath(x1, y1, x2, y2, segments, Math.min(24, distance * 0.23));
       const branches = [];
-      const branchCount = distance > 50 ? 2 : 1;
+      const branchCount = distance > 50 ? 3 : 2;
       for (let i = 0; i < branchCount; i += 1) {
         const pointIndex = Math.floor(random(2, Math.max(3, main.length - 2)));
         const origin = main[pointIndex];
@@ -127,7 +127,7 @@
         const endY = origin.y + Math.sin(angle) * branchLength;
         branches.push(makeJaggedPath(origin.x, origin.y, endX, endY, 4, 8));
       }
-      bolts.push({ main, branches, born: performance.now(), life: random(170, 285), strength });
+      bolts.push({ main, branches, born: performance.now(), life: random(230, 360), strength });
       if (bolts.length > 24) bolts.splice(0, bolts.length - 24);
 
       const end = main[main.length - 1];
@@ -156,7 +156,7 @@
       ctx.strokeStyle = color;
       ctx.lineWidth = widthValue;
       ctx.shadowColor = glow;
-      ctx.shadowBlur = widthValue > 1.3 ? 15 : 8;
+      ctx.shadowBlur = widthValue > 1.3 ? 24 : 13;
       ctx.stroke();
       ctx.restore();
     }
@@ -185,10 +185,10 @@
         grad.addColorStop(0, gradientColors[1]);
         grad.addColorStop(0.52, gradientColors[2]);
         grad.addColorStop(1, gradientColors[3]);
-        strokePath(bolt.main, grad, 2.1, "#9beaff", alpha);
-        strokePath(bolt.main, "rgba(255,255,255,.95)", 0.85, "#ffffff", alpha * 0.9);
+        strokePath(bolt.main, grad, 3.1, "#9beaff", alpha);
+        strokePath(bolt.main, "rgba(255,255,255,.98)", 1.25, "#ffffff", alpha);
         for (const branch of bolt.branches) {
-          strokePath(branch, "#a9eaff", 1.1, "#a9eaff", alpha * 0.72);
+          strokePath(branch, "#a9eaff", 1.7, "#a9eaff", alpha * 0.86);
           strokePath(branch, "rgba(255,255,255,.85)", 0.45, "#ffffff", alpha * 0.65);
         }
       }

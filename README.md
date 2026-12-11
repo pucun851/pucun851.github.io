@@ -1,27 +1,39 @@
 # pucun851 — Developer Portfolio
 
-A responsive, bilingual (English/Russian) static developer portfolio.\n\n**Live website:** https://pucun851.github.io/
+Live website: **https://pucun851.github.io/**
+
+A responsive, bilingual (English/Russian) developer portfolio built with static HTML, CSS and JavaScript.
+
+## Design
+
+- Dark graphite interface with restrained red accents
+- Responsive layout for desktop, tablet and mobile
+- Consistent inline SVG icon set
+- Custom project-preview illustrations, clearly used as visual mockups
+- Compact navigation, project cards and typography-led content
+- Reduced-motion support and accessible navigation labels
 
 ## Features
 
-- Responsive layout for desktop, tablet and mobile
 - English / Russian language toggle
 - Selected projects with honest development statuses
 - About, technology stack and contact sections
-- Lightweight HTML, CSS and JavaScript in one static page
 - No runtime dependencies or build step
-- Reduced-motion support and semantic navigation
+- Automatic GitHub Pages deployment on pushes to `main`
 
-## GitHub Pages
+## Project status
 
-The intended personal website repository name is **`pucun851.github.io`**. Rename this repository to that exact name under **Settings → General → Repository name** to use the root address:
+- **DevDock** links to a public repository.
+- **NATIVE AI Studio** is presented as architecture / product planning.
+- **SnapText** is presented as an early product concept.
+- **Telegram tools** are presented as development experiments.
 
-<https://pucun851.github.io/>
+The portfolio intentionally omits prototypes that are not ready to be featured and does not present concept UI previews as released product screenshots.
 
-Then open **Settings → Pages** and choose **GitHub Actions** as the publishing source. The workflow in `.github/workflows/deploy.yml` publishes the site on each push to `main`.
+## Deployment
 
-If the repository retains its current `-Copy` suffix, GitHub Pages will use a project URL containing that repository name instead.
+The site is published from the `main` branch using GitHub Actions. The workflow is defined in `.github/workflows/deploy.yml`.
 
-## Content accuracy
+## Content
 
-DevDock links to an existing public repository. NATIVE AI Studio, SnapText, Telegram tools and REALITY-3D-ANDROID are presented as concepts, architecture work, experiments or prototypes, not released products.
+Edit `index.html` for page content, layout, styling and language strings. Update `assets/favicon.svg` to change the site icon.

@@ -97,7 +97,7 @@ svg{display:block}
 .section-heading>p{max-width:360px;margin:0 0 3px;color:#aab3cb;font-size:11px;line-height:1.9}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;perspective:1200px}
 .project-card{border-radius:18px;transform-style:preserve-3d;transition:transform .2s ease,border-color .25s,box-shadow .25s;--mx:50%;--my:50%;min-width:0}
-.project-card:hover{border-color:rgba(211,235,255,.48);box-shadow:inset 1px 1px 0 #ffffff35,0 24px 58px #0005,0 0 35px #94d5ff12}
+.project-card[data-tilt]:hover{transform:perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-3px);border-color:rgba(211,235,255,.48);box-shadow:inset 1px 1px 0 #ffffff35,0 24px 58px #0005,0 0 35px #94d5ff12}
 .project-featured{grid-column:span 2;display:grid;grid-template-columns:1.08fr .92fr;min-height:350px}
 .project-visual{position:relative;min-height:255px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:24px;border-bottom:1px solid rgba(225,237,255,.13);background:radial-gradient(ellipse at 50% 48%,rgba(108,153,226,.18),transparent 65%),linear-gradient(145deg,rgba(38,51,83,.64),rgba(17,22,42,.82))}
 .project-featured .project-visual{height:100%;min-height:350px;border-right:1px solid rgba(225,237,255,.13);border-bottom:0}

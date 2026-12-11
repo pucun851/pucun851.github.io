@@ -193,7 +193,7 @@ svg{display:block}
 .footer-brand .brand-symbol{height:29px;width:29px;border-radius:9px;font-size:17px}
 .footer-brand .brand-copy{color:#c7d0e1}
 .footer-brand .brand-copy small{color:#77839b}
-.footer-note i{color:#d6baff;font-style:normal}
+.footer-note i{color:#d6baff;font-style:normal}.footer-note small{display:block;margin-top:4px;font-size:6px;letter-spacing:.4px;color:#77839b}
 .back-top{color:#aebbd2;transition:color .2s}.back-top:hover{color:white}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.25,1)}
 .reveal.visible{opacity:1;transform:none}

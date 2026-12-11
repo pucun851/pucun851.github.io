@@ -1,39 +1,35 @@
-# pucun851 — Developer Portfolio
+# pucun851 — Digital Playground
 
 Live website: **https://pucun851.github.io/**
 
-A responsive, bilingual (English/Russian) developer portfolio built with static HTML, CSS and JavaScript.
+A responsive bilingual (English/Russian) developer portfolio with a liquid-glass visual language.
 
-## Design
+## Interface
 
-- Dark graphite interface with restrained red accents
-- Responsive layout for desktop, tablet and mobile
-- Consistent inline SVG icon set
-- Custom project-preview illustrations, clearly used as visual mockups
-- Compact navigation, project cards and typography-led content
-- Reduced-motion support and accessible navigation labels
+- Deep-space background with animated stars and nebula layers
+- Frosted glass cards, iridescent highlights and liquid sphere artwork
+- Cursor-reactive lightning, branching sparks and a soft glow on desktop pointers
+- Subtle 3D card tilt and interactive hover lighting
+- Responsive project cards and compact mobile navigation
+- Reduced-motion support for visitors who prefer less animation
+- Lightweight vanilla HTML, CSS and JavaScript; no framework runtime
 
-## Features
+## Projects shown
 
-- English / Russian language toggle
-- Selected projects with honest development statuses
-- About, technology stack and contact sections
-- No runtime dependencies or build step
-- Automatic GitHub Pages deployment on pushes to `main`
+- **DevDock** — public repository
+- **NATIVE AI Studio** — architecture / product concept
+- **SnapText** — early product concept
+- **Telegram tools** — development experiments
 
-## Project status
+Projects are labelled by their actual stage. The portfolio does not present concepts as finished releases.
 
-- **DevDock** links to a public repository.
-- **NATIVE AI Studio** is presented as architecture / product planning.
-- **SnapText** is presented as an early product concept.
-- **Telegram tools** are presented as development experiments.
+## Files
 
-The portfolio intentionally omits prototypes that are not ready to be featured and does not present concept UI previews as released product screenshots.
+- `index.html` — page structure and EN/RU content
+- `assets/styles.css` — visual system, glass effects and responsive layout
+- `assets/app.js` — language toggle, reveal effects, cursor lightning and card tilt
+- `assets/favicon.svg` — site icon
 
 ## Deployment
 
-The site is published from the `main` branch using GitHub Actions. The workflow is defined in `.github/workflows/deploy.yml`.
-
-## Content
-
-Edit `index.html` for page content, layout, styling and language strings. Update `assets/favicon.svg` to change the site icon.
+GitHub Pages is deployed from `main` by the workflow in `.github/workflows/deploy.yml`.

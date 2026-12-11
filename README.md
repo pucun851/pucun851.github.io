@@ -1,27 +1,27 @@
 # pucun851 — Developer Portfolio
 
-A responsive, bilingual (English/Russian) static portfolio website for GitHub Pages.
+A responsive, bilingual (English/Russian) static developer portfolio.
 
 ## Features
 
 - Responsive layout for desktop, tablet and mobile
 - English / Russian language toggle
-- Project cards with clear, honest project statuses
+- Selected projects with honest development statuses
 - About, technology stack and contact sections
-- Lightweight vanilla HTML, CSS and JavaScript
-- No build step or runtime dependencies
+- Lightweight HTML, CSS and JavaScript in one static page
+- No runtime dependencies or build step
 - Reduced-motion support and semantic navigation
 
-## Deploy with GitHub Pages
+## GitHub Pages
 
-The intended personal site repository name is `pucun851.github.io`. Once this repository is renamed to that exact name, enable GitHub Pages using **Settings → Pages → Source: GitHub Actions**. The included workflow deploys the static site automatically on every push to `main`.
+The intended personal website repository name is **`pucun851.github.io`**. Rename this repository to that exact name under **Settings → General → Repository name** to use the root address:
 
-If the repository keeps its current `-Copy` suffix, it will be a project site and use a URL containing the repository name.
+<https://pucun851.github.io/>
 
-## Update content
+Then open **Settings → Pages** and choose **GitHub Actions** as the publishing source. The workflow in `.github/workflows/deploy.yml` publishes the site on each push to `main`.
 
-Edit `index.html`, `styles.css` and `script.js`. Project descriptions and translations are in `index.html` and `script.js` respectively.
+If the repository retains its current `-Copy` suffix, GitHub Pages will use a project URL containing that repository name instead.
 
-## Accuracy notes
+## Content accuracy
 
-Project cards distinguish the existing public DevDock repository from NATIVE AI Studio, SnapText, Telegram bot experiments and REALITY-3D-ANDROID, which are presented as concepts, architecture work, experiments or prototypes rather than released products.
+DevDock links to an existing public repository. NATIVE AI Studio, SnapText, Telegram tools and REALITY-3D-ANDROID are presented as concepts, architecture work, experiments or prototypes, not released products.

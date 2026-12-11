@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0c0e">
-  <meta name="description" content="pucun851 — independent developer portfolio. Software projects, developer tools and experiments.">
+  <meta name="theme-color" content="#0d0e10">
+  <meta name="description" content="pucun851 — developer portfolio. Selected software projects, tools and experiments.">
   <meta property="og:title" content="pucun851 — Developer Portfolio">
-  <meta property="og:description" content="Selected software projects, tools and experiments.">
+  <meta property="og:description" content="Software projects, developer tools and experiments.">
   <meta property="og:type" content="website">
   <title>pucun851 — Developer Portfolio</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -14,89 +14,323 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#0b0c0e;--panel:#111316;--panel2:#16191d;--line:#292c31;--text:#f2f1ed;--muted:#a1a3a8;--dim:#6f747c;--red:#ee5047;--green:#9bc7a4;--mono:"DM Mono",monospace;--sans:"Manrope",system-ui,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.7 var(--sans);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 78% 3%,#69211c30,transparent 35%),radial-gradient(ellipse at 9% 55%,#fff06,transparent 30%)}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 56px));margin:auto}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:5}.brand{display:flex;align-items:center;gap:12px;font:10px var(--mono);letter-spacing:1.2px}.brand-mark{font:800 27px var(--sans);letter-spacing:-3px}.brand-mark i{color:var(--red);font-style:normal}.brand small{color:var(--red)}nav{display:flex;gap:32px}nav a,.quiet-link{color:var(--muted);font-size:11px;transition:color .2s}nav a:hover,.quiet-link:hover{color:#fff}.actions{display:flex;align-items:center;gap:14px}.lang,.github{border:1px solid var(--line);background:transparent;color:var(--text);padding:8px 12px;font:10px var(--mono);cursor:pointer}.github{display:inline-flex;gap:8px;align-items:center}.mobile-toggle{display:none}.lang:hover,.github:hover{border-color:#78413d}.mobile-toggle{display:none;background:none;color:white;border:1px solid var(--line);padding:8px}.hero{min-height:610px;padding:88px 0 65px;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center;position:relative}.eyebrow{font:9px var(--mono);letter-spacing:1.5px;color:#a5a7aa;text-transform:uppercase}.eyebrow b{color:var(--red);font-weight:500}.online{display:inline-block;width:6px;height:6px;background:var(--green);border-radius:50%;margin-right:9px;box-shadow:0 0 10px #9bc7a477}.hero h1{font-size:clamp(55px,7vw,88px);letter-spacing:-5px;line-height:1.02;font-weight:600;margin:25px 0}.hero h1 em,.section-title em{font-style:normal;color:var(--red)}.lead{max-width:500px;color:var(--muted);font-size:13px;line-height:2}.cta{display:flex;align-items:center;gap:26px;margin-top:29px}.button{display:inline-flex;align-items:center;gap:24px;background:var(--red);padding:12px 16px;font-weight:700;font-size:11px;transition:.2s}.button:hover{background:#ff6258;transform:translateY(-2px)}.quiet-link{display:flex;gap:10px}.meta{margin-top:55px;color:var(--dim);font:8px var(--mono);letter-spacing:1px}.terminal-wrap{position:relative;display:grid;place-items:center;min-height:370px}.orbit{position:absolute;width:410px;height:250px;border:1px solid #e9514530;border-radius:50%;transform:rotate(-25deg)}.orbit.two{width:340px;height:330px;transform:rotate(44deg);border-color:#ffffff12}.terminal{width:min(100%,440px);background:#111316ed;border:1px solid #3b3e44;box-shadow:0 30px 90px #0009;position:relative;z-index:1;transform:rotate(1deg)}.term-head,.term-foot{height:38px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;color:#777d84;font:8px var(--mono)}.dots{display:flex;gap:5px}.dots i{width:6px;height:6px;border-radius:50%;background:#555a61}.dots i:first-child{background:var(--red)}.term-body{padding:24px 22px;font:10px/2.1 var(--mono);color:#d7d8d4}.muted-code{color:#929aa4}.red-code{color:#f17469}.green-code{color:#a9c99d}.indent{padding-left:24px}.term-prompt{margin-top:17px;padding-top:12px;border-top:1px solid #ffffff12;color:#767c83}.term-prompt i{display:inline-block;width:5px;height:9px;background:var(--red);margin-right:8px;animation:blink 1s steps(2) infinite}.term-foot{border:0;border-top:1px solid #ffffff12}.term-foot b{color:var(--green)}@keyframes blink{50%{opacity:0}}.float-chip{position:absolute;background:#15181c;border:1px solid #393d43;padding:9px 12px;font:8px/1.6 var(--mono);letter-spacing:.7px;color:#92979e;z-index:2}.float-chip strong{color:#f0efeb}.chip-a{right:-3px;top:25px}.chip-b{bottom:16px;left:-10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:23px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stats div{padding-left:22px;border-left:1px solid var(--line)}.stats div:first-child{padding-left:0;border:0}.stats strong{display:block;font-size:24px;line-height:1.2}.stats span{color:var(--dim);font:8px var(--mono);letter-spacing:1px}.section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:36px}.section-index{color:var(--red);font:9px var(--mono);letter-spacing:1px;margin-bottom:13px}.section-title{font-size:clamp(38px,4.5vw,57px);letter-spacing:-3px;line-height:1.1;font-weight:600;margin:0}.section-head>p{max-width:360px;color:var(--muted);font-size:11px;line-height:1.9;margin:0}.projects{display:grid;grid-template-columns:1fr 1fr;gap:17px}.project{background:var(--panel);border:1px solid var(--line);transition:transform .2s,border-color .2s;overflow:hidden}.project:hover{transform:translateY(-4px);border-color:#60403d}.featured{grid-column:span 2;display:grid;grid-template-columns:1.12fr .88fr}.project-art{height:220px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#8e2c273c,transparent 55%),#14171b}.featured .project-art{height:100%;min-height:300px}.art-index{position:absolute;bottom:12px;left:14px;font:8px var(--mono);letter-spacing:1px;color:#80858d}.mock-window{width:74%;height:72%;background:#0c0e11;border:1px solid #474c54;box-shadow:0 20px 35px #0008;transform:perspective(700px) rotateY(-7deg)}.mock-head{height:25px;border-bottom:1px solid #30343b;padding:7px;display:flex;gap:5px}.mock-head i{width:5px;height:5px;background:#626873;border-radius:50%}.mock-head i:first-child{background:var(--red)}.mock-ui{padding:16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.mock-ui span{height:34px;background:#1d242b;border:1px solid #303942}.mock-ui .chart{grid-column:span 3;height:85px;background:repeating-linear-gradient(90deg,transparent 0 18px,#e9524530 19px 20px),linear-gradient(0deg,#171b20,#0d1013);border-bottom:1px solid #6d3935}.art-symbol{font-size:95px;font-weight:800;letter-spacing:-10px;color:#e8e5df}.art-symbol i{font-style:normal;color:var(--red)}.art-paper{background:#ddd6c9;color:#1c1c1a;width:160px;height:175px;padding:20px;transform:rotate(-4deg);box-shadow:14px 16px 30px #0005}.art-paper strong{display:block;font-size:25px;line-height:1.1;margin-top:20px}.art-paper em{color:#b54238;font-style:normal}.art-bot{border:1px solid #536a73;border-radius:23px;padding:24px 29px;font:12px var(--mono);color:#b5cbd0;background:#17252a;box-shadow:0 0 70px #477b8830}.art-orb{width:104px;height:104px;border:1px solid #cf665a;border-radius:50%;box-shadow:inset 0 0 25px #e64c4433,0 0 35px #e64c4433}.project-info{padding:26px}.featured .project-info{padding:35px;display:flex;flex-direction:column;justify-content:center}.project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font:8px var(--mono);letter-spacing:1px;color:#92969d}.status{color:var(--green)}.status:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;display:inline-block;margin-right:7px}.status.plan{color:#d3a27c}.project h3{font-size:24px;letter-spacing:-1px;margin:13px 0 8px}.project p{font-size:11px;line-height:1.9;color:var(--muted);margin:0 0 17px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}.tags span{padding:5px 8px;background:#191d21;color:#b7bbc0;font:8px var(--mono)}.project-link{display:inline-flex;gap:10px;margin-top:18px;color:#e7e7e2;font-size:10px}.project-link span{color:var(--red)}.note{margin-top:17px;color:#92969d;font:8px var(--mono);letter-spacing:.4px}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center;padding-top:30px}.about-art{height:320px;border:1px solid var(--line);background:radial-gradient(circle at center,#742a2540,transparent 55%),#111316;display:grid;place-items:center;position:relative;overflow:hidden}.about-art:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:40px 40px;opacity:.05}.about-art strong{font-size:110px;letter-spacing:-12px;z-index:1}.about-art strong span{color:var(--red)}.about-art small{position:absolute;top:18px;left:18px;color:#858a91;font:8px var(--mono);letter-spacing:1px}.about-copy p{color:var(--muted);font-size:12px;line-height:2}.principles{border-top:1px solid var(--line);margin-top:24px}.principles div{padding:10px 0;border-bottom:1px solid #ffffff10;display:flex;gap:18px;font-size:11px}.principles span{font:9px var(--mono);color:var(--red)}.skills{border-top:1px solid var(--line)}.skill-row{display:grid;grid-template-columns:220px 1fr;gap:25px;padding:22px 0;border-bottom:1px solid var(--line)}.skill-row b{font:9px var(--mono);letter-spacing:1px;color:#a5a9ae}.pills{display:flex;flex-wrap:wrap;gap:7px}.pills span{padding:7px 10px;background:#15191d;color:#d1d3d0;font:9px var(--mono)}.contact{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:45px 0 35px;position:relative;overflow:hidden}.contact:after{content:"";position:absolute;width:450px;height:450px;right:-100px;top:-220px;background:radial-gradient(circle,#9e302733,transparent 65%);pointer-events:none}.contact h2{font-size:clamp(52px,7vw,85px);letter-spacing:-5px;line-height:1.05;margin:25px 0}.contact h2 em{color:var(--red);font-style:normal}.contact p{max-width:430px;color:var(--muted);font-size:12px;line-height:1.9}.contact .button{margin-top:18px}.footer{min-height:85px;display:flex;align-items:center;justify-content:space-between;color:var(--dim);font:8px var(--mono);letter-spacing:.7px}.footer a:hover{color:var(--red)}.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.reveal.show{opacity:1;transform:none}
-    @media(max-width:900px){.hero{gap:15px}.hero h1{letter-spacing:-3px}.about{gap:36px}.section{padding:90px 0}}
-    @media(max-width:700px){.wrap{width:calc(100% - 36px)}.topbar{height:68px;position:relative}.topbar nav{display:none;position:absolute;top:67px;left:0;right:0;padding:14px 18px;background:#111316;border:1px solid var(--line);border-top:0;flex-direction:column;gap:14px;z-index:9}.topbar nav.open{display:flex}.mobile-toggle{display:block;border:1px solid var(--line);background:none;color:var(--text);padding:8px 10px;font:9px var(--mono);cursor:pointer}.hero{grid-template-columns:1fr;padding:65px 0 60px;gap:20px}.hero h1{font-size:clamp(54px,13vw,76px);letter-spacing:-3.5px}.terminal-wrap{min-height:330px}.orbit{width:88%;height:220px}.orbit.two{height:280px}.chip-a{right:0;top:8px}.chip-b{left:0;bottom:0}.stats{grid-template-columns:1fr 1fr;row-gap:18px}.stats div:nth-child(3){padding-left:0;border:0}.section{padding:78px 0}.section-head{display:block}.section-head>p{margin-top:15px}.projects{grid-template-columns:1fr}.featured{grid-column:auto;grid-template-columns:1fr}.featured .project-art{min-height:250px;height:250px}.featured .project-info{padding:26px}.about{grid-template-columns:1fr;gap:32px}.about-art{height:250px}.about-art strong{font-size:90px}.skill-row{grid-template-columns:1fr;gap:14px}.contact{padding-top:35px}.contact h2{letter-spacing:-3px}.footer{gap:12px;flex-wrap:wrap;padding:17px 0}.footer span{order:3;width:100%}}
-    @media(max-width:420px){.wrap{width:calc(100% - 28px)}.actions{gap:7px}.github{padding:7px 9px}.hero h1{font-size:51px}.cta{gap:16px;flex-wrap:wrap}.term-body{padding:18px 13px;font-size:9px}.terminal{width:96%}.project-info{padding:22px}.project-top{align-items:flex-start;flex-direction:column}.stats strong{font-size:21px}}
+    :root{
+      color-scheme:dark;
+      --bg:#0d0e10;--surface:#131518;--surface-2:#191c20;--surface-3:#20242a;
+      --line:#2a2e34;--line-soft:#ffffff10;--text:#f1f1ee;--muted:#a1a5aa;--subtle:#747a82;
+      --accent:#e65a50;--accent-soft:#e65a5019;--green:#9bc7a4;--amber:#d4aa7d;
+      --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Mono",ui-monospace,monospace;
+      --radius:14px;--max:1120px
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:94px}
+    body{margin:0;background:var(--bg);color:var(--text);font:14px/1.7 var(--sans);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#ffffff04,transparent 28%),radial-gradient(ellipse at 88% 8%,#e65a5009,transparent 34%)}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    svg{display:block}
+    .icon{width:16px;height:16px;flex:none;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .icon-sm{width:13px;height:13px}
+    .wrap{width:min(var(--max),calc(100% - 56px));margin:auto}
+    .topbar{height:76px;display:flex;align-items:center;justify-content:space-between;gap:26px;border-bottom:1px solid var(--line-soft);position:sticky;top:0;z-index:10;background:#0d0e10e8;backdrop-filter:blur(16px)}
+    .brand{display:inline-flex;align-items:center;gap:11px;font:10px var(--mono);letter-spacing:1.1px;white-space:nowrap}
+    .brand-mark{width:30px;height:30px;display:grid;place-items:center;border:1px solid #555b63;border-radius:8px;font:700 18px var(--sans);letter-spacing:-2px}
+    .brand-mark span{color:var(--accent)}
+    .brand small{color:var(--subtle);font-size:9px}
+    nav{display:flex;align-items:center;gap:28px}
+    nav a,.quiet-link{font-size:11px;color:var(--muted);transition:color .18s}
+    nav a:hover,.quiet-link:hover{color:var(--text)}
+    .actions{display:flex;align-items:center;gap:9px}
+    .lang,.github,.mobile-toggle{height:34px;border:1px solid var(--line);background:transparent;color:var(--text);padding:0 11px;font:10px var(--mono);border-radius:8px;cursor:pointer;transition:border-color .18s,background .18s}
+    .github{display:inline-flex;align-items:center;gap:8px}
+    .lang:hover,.github:hover,.mobile-toggle:hover{border-color:#656a72;background:#ffffff07}
+    .mobile-toggle{display:none;align-items:center;gap:8px}
+    .hero{min-height:570px;padding:92px 0 78px;display:grid;grid-template-columns:1.02fr .98fr;gap:55px;align-items:center}
+    .eyebrow,.section-index,.micro-label{font:9px var(--mono);letter-spacing:1.2px;text-transform:uppercase;color:var(--subtle)}
+    .eyebrow{display:flex;align-items:center;gap:10px}
+    .eyebrow b{color:#c2c4c4;font-weight:400}
+    .online{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #9bc7a416}
+    .hero h1{font-size:clamp(53px,6.6vw,82px);letter-spacing:-5px;line-height:1.04;font-weight:600;margin:25px 0 22px}
+    .hero h1 em,.section-title em,.contact h2 em{font-style:normal;color:var(--accent)}
+    .lead{max-width:490px;color:var(--muted);font-size:13px;line-height:2}
+    .cta{display:flex;align-items:center;gap:22px;margin-top:30px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:42px;background:var(--accent);color:#fff;padding:0 16px;border-radius:8px;font-size:11px;font-weight:700;transition:background .18s,transform .18s}
+    .button:hover{background:#f16a60;transform:translateY(-2px)}
+    .quiet-link{display:inline-flex;align-items:center;gap:8px}
+    .meta{margin-top:48px;color:var(--subtle);font:8px var(--mono);letter-spacing:1px}
+    .hero-visual{position:relative;min-height:348px;display:flex;align-items:center;justify-content:center}
+    .workspace{position:relative;width:100%;max-width:470px;border:1px solid #343940;border-radius:13px;background:#111316;box-shadow:0 26px 72px #0008;overflow:hidden}
+    .workspace-head{height:43px;padding:0 15px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .window-controls{display:flex;gap:5px}.window-controls i{width:6px;height:6px;border-radius:50%;background:#59616b}.window-controls i:first-child{background:var(--accent)}
+    .workspace-caption{font:8px var(--mono);color:var(--subtle);letter-spacing:.7px}
+    .workspace-body{padding:19px}
+    .workspace-kicker{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+    .workspace-kicker span:first-child{font:8px var(--mono);color:#9da3aa;letter-spacing:1px}
+    .live-tag{display:inline-flex;align-items:center;gap:6px;color:var(--green);font:8px var(--mono)}
+    .live-tag:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+    .flow{display:grid;grid-template-columns:1fr 22px 1fr;align-items:center;gap:7px}
+    .flow-node{min-height:94px;border:1px solid #30363d;border-radius:9px;background:#171a1e;padding:13px;display:flex;flex-direction:column;justify-content:space-between}
+    .node-top{display:flex;align-items:center;justify-content:space-between;color:#aeb3b8}
+    .node-top .icon{width:17px;height:17px;color:var(--accent)}
+    .node-number{font:8px var(--mono);color:var(--subtle)}
+    .flow-node strong{font-size:11px;font-weight:600}
+    .flow-node small{font:8px var(--mono);color:var(--subtle)}
+    .flow-connector{display:grid;place-items:center;color:#737b84}
+    .flow-connector .icon{width:16px;height:16px}
+    .workspace-bottom{margin-top:14px;padding:11px 12px;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0f1113}
+    .workspace-bottom span{font:8px var(--mono);color:#969ca3}
+    .workspace-bottom b{font-weight:500;color:var(--text)}
+    .visual-note{position:absolute;left:-16px;bottom:4px;padding:8px 10px;background:#191c20;border:1px solid #343940;border-radius:7px;color:#9ca2a9;font:8px var(--mono);letter-spacing:.6px}
+    .visual-note b{color:var(--text);font-weight:500}
+    .section{padding:100px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:30px}
+    .section-index{color:var(--accent);margin-bottom:12px}
+    .section-title{margin:0;font-size:clamp(37px,4.4vw,54px);line-height:1.1;letter-spacing:-3px;font-weight:600}
+    .section-head>p{max-width:390px;margin:0;color:var(--muted);font-size:11px;line-height:1.9}
+    .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .project{min-width:0;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,transform .2s,background .2s}
+    .project:hover{border-color:#50565e;transform:translateY(-3px);background:#15181b}
+    .project.featured{grid-column:span 2;display:grid;grid-template-columns:1.08fr .92fr}
+    .project-preview{min-height:222px;position:relative;overflow:hidden;padding:18px;display:flex;align-items:center;justify-content:center;background:#101215;border-bottom:1px solid var(--line)}
+    .featured .project-preview{height:100%;min-height:290px;border-bottom:0;border-right:1px solid var(--line)}
+    .preview-label{position:absolute;left:15px;bottom:12px;font:8px var(--mono);letter-spacing:.9px;color:#767e87}
+    .preview-toolbar{position:absolute;left:14px;right:14px;top:13px;display:flex;align-items:center;justify-content:space-between}
+    .preview-toolbar span{font:8px var(--mono);color:#77808a;letter-spacing:.6px}
+    .mini-dots{display:flex;gap:4px}.mini-dots i{width:5px;height:5px;border-radius:50%;background:#59616b}
+    .mini-dots i:first-child{background:var(--accent)}
+    .devdock-ui{width:88%;max-width:410px;height:177px;display:grid;grid-template-columns:72px 1fr;border:1px solid #343b43;border-radius:8px;background:#0e1013;overflow:hidden;box-shadow:0 18px 40px #0007}
+    .devdock-sidebar{padding:12px 8px;border-right:1px solid #2b3037;background:#121519}
+    .side-brand{font:7px var(--mono);color:#d7d9dc;margin-bottom:17px}
+    .side-line{height:5px;border-radius:3px;background:#363e47;margin:9px 0;width:80%}
+    .side-line.active{background:#a94d47;width:90%}
+    .devdock-main{padding:12px}
+    .mock-title{font-size:9px;font-weight:600;margin-bottom:4px}
+    .mock-subtitle{font:6px var(--mono);color:#7e8791;margin-bottom:11px}
+    .mock-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:10px}
+    .mock-stats div{height:30px;padding:5px;border:1px solid #2b333b;background:#171b20;border-radius:4px}
+    .mock-stats b{display:block;font:8px var(--mono);color:#e6e8e9}.mock-stats span{display:block;font:5px var(--mono);color:#75808a}
+    .mock-table{border:1px solid #2b333b;border-radius:4px;overflow:hidden}
+    .mock-row{height:17px;display:grid;grid-template-columns:1.4fr .7fr .5fr;align-items:center;padding:0 7px;border-bottom:1px solid #222930;font:5px var(--mono);color:#89919a}
+    .mock-row:last-child{border:0}.mock-row b{color:#d6dadb;font-weight:400}.mock-row i{width:5px;height:5px;border-radius:50%;background:var(--green);display:inline-block;margin-right:4px}
+    .native-ui{width:87%;max-width:405px;min-height:174px;display:grid;grid-template-columns:1fr 100px;border:1px solid #363d45;border-radius:8px;background:#101316;overflow:hidden;box-shadow:0 16px 35px #0006}
+    .native-main{padding:15px}
+    .native-heading{font-size:9px;font-weight:600;margin-bottom:5px}
+    .native-path{font:6px var(--mono);color:#7d8791;margin-bottom:13px}
+    .code-line{display:flex;gap:10px;margin:6px 0;font:7px var(--mono);color:#8d98a4}
+    .code-line b{font-weight:400;color:#d3a17b}.code-line em{font-style:normal;color:#9ebcaa}
+    .native-panel{padding:12px 9px;border-left:1px solid #303840;background:#171b20}
+    .panel-title{font:6px var(--mono);color:#9da6af;margin-bottom:10px}
+    .risk-meter{height:5px;border-radius:3px;background:#313a3f;overflow:hidden;margin:8px 0 6px}.risk-meter i{display:block;width:28%;height:100%;background:var(--green)}
+    .risk-copy{font:6px var(--mono);color:#8b959e}
+    .snap-ui{width:88%;max-width:410px;height:174px;display:grid;grid-template-columns:75px 1fr;border:1px solid #343b43;border-radius:8px;background:#eeeae2;color:#353432;overflow:hidden;box-shadow:0 16px 35px #0006}
+    .snap-sidebar{background:#e2ddd3;padding:12px 8px;border-right:1px solid #d3cec4}
+    .snap-brand{font:7px var(--mono);font-weight:500;margin-bottom:17px;color:#514b43}
+    .snap-side-line{height:5px;border-radius:3px;background:#c5beb2;margin:9px 0;width:80%}.snap-side-line.active{background:#ad6d60;width:90%}
+    .snap-page{padding:14px 17px;background:#f5f2eb}
+    .snap-page small{font:6px var(--mono);color:#998e7d}
+    .snap-page strong{display:block;font:600 18px/1.15 var(--sans);letter-spacing:-.8px;margin:11px 0 8px;color:#2e2d2a}
+    .snap-page p{width:84%;height:4px;background:#ded9cf;border-radius:3px;margin:5px 0}
+    .snap-page p.short{width:54%}
+    .telegram-ui{width:88%;max-width:410px;height:174px;border:1px solid #35434a;border-radius:8px;background:#11191d;overflow:hidden;box-shadow:0 16px 35px #0006}
+    .telegram-head{height:29px;border-bottom:1px solid #2b393f;display:flex;align-items:center;gap:8px;padding:0 10px;font:7px var(--mono);color:#dce4e5}
+    .telegram-avatar{width:15px;height:15px;border-radius:5px;display:grid;place-items:center;background:#304f58;color:#b7d2d6}
+    .chat-body{padding:11px;display:flex;flex-direction:column;gap:7px}
+    .bubble{max-width:78%;padding:7px 9px;border-radius:7px;background:#1c2b31;color:#cbd7d8;font:7px/1.5 var(--mono)}
+    .bubble.right{align-self:flex-end;background:#294239;color:#d5e5da}
+    .bubble small{display:block;color:#82979a;font:6px var(--mono);margin-top:3px}
+    .project-info{padding:22px 23px 23px}
+    .featured .project-info{padding:30px;display:flex;flex-direction:column;justify-content:center}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font:8px var(--mono);letter-spacing:.8px;color:#9299a1}
+    .status{display:inline-flex;align-items:center;gap:7px;color:var(--green);white-space:nowrap}
+    .status:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+    .status.plan{color:var(--amber)}
+    .project h3{font-size:21px;letter-spacing:-.8px;margin:12px 0 7px;font-weight:650}
+    .project p{font-size:11px;line-height:1.9;color:var(--muted);margin:0}
+    .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:17px}
+    .tags span{padding:5px 8px;background:#1a1e23;border:1px solid #292e35;border-radius:5px;color:#b8bec4;font:8px var(--mono)}
+    .project-link{display:inline-flex;align-items:center;gap:8px;margin-top:19px;color:#e8e9e6;font-size:10px;font-weight:600;width:max-content}
+    .project-link .icon{color:var(--accent);width:13px;height:13px;transition:transform .18s}
+    .project-link:hover .icon{transform:translate(2px,-2px)}
+    .project-note{margin-top:15px;color:var(--subtle);font:8px var(--mono);letter-spacing:.5px}
+    .more-card{grid-column:span 2;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px;background:#111316;border:1px solid var(--line);border-radius:10px;transition:border-color .18s}
+    .more-card:hover{border-color:#5b626b}
+    .more-left{display:flex;align-items:center;gap:14px}
+    .more-icon{width:38px;height:38px;display:grid;place-items:center;background:#1c2025;border:1px solid #333a42;border-radius:9px;color:#d8dcdf}
+    .more-left strong{display:block;font-size:11px}.more-left small{display:block;color:var(--subtle);font:8px var(--mono);margin-top:2px}
+    .more-arrow{color:var(--accent)}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+    .about-panel{padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+    .about-panel-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:15px}
+    .about-panel-head strong{font-size:12px}.about-panel-head span{font:8px var(--mono);color:var(--subtle)}
+    .about-row{display:flex;justify-content:space-between;gap:15px;padding:9px 0;border-bottom:1px solid #ffffff0a;font-size:10px}
+    .about-row:last-child{border:0}.about-row span:first-child{color:var(--subtle)}.about-row span:last-child{color:#d9dcdd;text-align:right}
+    .about-copy p{font-size:12px;line-height:2;color:var(--muted);margin:18px 0 0}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px}
+    .principle{padding:12px;border:1px solid var(--line);border-radius:8px;background:#111316}
+    .principle span{display:block;color:var(--accent);font:8px var(--mono);margin-bottom:7px}
+    .principle b{font-size:9px;font-weight:600}
+    .skills{border-top:1px solid var(--line)}
+    .skill-row{display:grid;grid-template-columns:205px 1fr;gap:25px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .skill-row>strong{font:9px var(--mono);letter-spacing:.8px;color:#a5aab0;font-weight:400;padding-top:6px}
+    .pills{display:flex;flex-wrap:wrap;gap:7px}
+    .pills span{display:inline-flex;align-items:center;gap:7px;padding:7px 9px;background:#14171a;border:1px solid #292e34;border-radius:6px;color:#c8cdd0;font:9px var(--mono)}
+    .pills span:before{content:"";width:4px;height:4px;border-radius:1px;background:#77818b}
+    .contact{padding:42px 0 45px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:end;justify-content:space-between;gap:35px}
+    .contact h2{font-size:clamp(44px,6vw,72px);letter-spacing:-4px;line-height:1.05;margin:17px 0 12px;font-weight:600}
+    .contact p{max-width:410px;font-size:11px;line-height:1.9;color:var(--muted);margin:0}
+    .footer{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:15px;color:var(--subtle);font:8px var(--mono);letter-spacing:.6px}
+    .footer a:hover{color:var(--text)}
+    .reveal{opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
+    .reveal.show{opacity:1;transform:none}
+    @media(max-width:900px){.hero{gap:25px}.hero h1{letter-spacing:-3.5px}.about-grid{gap:34px}.section{padding:84px 0}}
+    @media(max-width:700px){
+      .wrap{width:calc(100% - 36px)}.topbar{height:68px;gap:12px}
+      .topbar nav{display:none;position:absolute;top:67px;left:0;right:0;padding:15px;background:#131518;border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;flex-direction:column;align-items:stretch;gap:0}
+      .topbar nav.open{display:flex}.topbar nav a{padding:10px 4px;border-bottom:1px solid #ffffff0b}.topbar nav a:last-child{border:0}
+      .mobile-toggle{display:inline-flex;align-items:center}.mobile-toggle .icon{width:13px;height:13px}
+      .hero{grid-template-columns:1fr;padding:65px 0 55px;gap:25px}.hero h1{font-size:clamp(54px,12vw,72px);letter-spacing:-3.5px}
+      .hero-visual{min-height:310px}.workspace{max-width:500px}.visual-note{left:0;bottom:-9px}
+      .section{padding:76px 0}.section-head{display:block}.section-head>p{margin-top:14px}
+      .projects{grid-template-columns:1fr}.project.featured{grid-column:auto;grid-template-columns:1fr}
+      .featured .project-preview{min-height:225px;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+      .featured .project-info{padding:23px}.more-card{grid-column:auto}
+      .about-grid{grid-template-columns:1fr;gap:28px}.skill-row{grid-template-columns:1fr;gap:12px}
+      .contact{align-items:flex-start;flex-direction:column}.contact .button{margin-top:2px}
+    }
+    @media(max-width:430px){
+      .wrap{width:calc(100% - 28px)}.brand{gap:8px;font-size:9px}.brand-mark{width:28px;height:28px}
+      .actions{gap:6px}.github{padding:0 8px}.hero h1{font-size:49px;letter-spacing:-3px}
+      .cta{gap:15px;flex-wrap:wrap}.flow{grid-template-columns:1fr 16px 1fr;gap:4px}
+      .flow-node{min-height:88px;padding:10px}.flow-node strong{font-size:10px}.workspace-body{padding:14px}
+      .principles{grid-template-columns:1fr}.principle{display:flex;align-items:center;gap:12px}.principle span{margin:0}
+      .project-top{align-items:flex-start;flex-direction:column;gap:8px}.project-info{padding:20px}.footer{padding:17px 0;flex-wrap:wrap}.footer span{width:100%;order:3}
+    }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-7A5.4 5.4 0 0 0 19 4.7 5 5 0 0 0 18.9 1S17.7.7 15 2.5a13.2 13.2 0 0 0-7 0C5.3.7 4.1 1 4.1 1A5 5 0 0 0 4 4.7a5.4 5.4 0 0 0-1.4 3.7c0 5.5 3.2 6.7 6.2 7A3.4 3.4 0 0 0 8 18.1V22"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path dm="3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5m8 10h8"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8m-4-5v5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
   <div class="wrap">
     <header class="topbar">
-      <a class="brand" href="#top"><span class="brand-mark">p<i>.</i></span><span>PUCUN851 <small>/ DEVELOPER</small></span></a>
+      <a class="brand" href="#top" aria-label="pucun851 home"><span class="brand-mark">p<span>.</span></span><span>PUCUN851 <small>/ DEVELOPER</small></span></a>
       <nav id="mainNav" aria-label="Main navigation"><a href="#work" data-en="Work" data-ru="Проекты">Work</a><a href="#about" data-en="About" data-ru="Обо мне">About</a><a href="#stack" data-en="Stack" data-ru="Стек">Stack</a><a href="#contact" data-en="Contact" data-ru="Контакты">Contact</a></nav>
-      <button class="mobile-toggle" id="mobileToggle" type="button" aria-expanded="false">MENU</button>
-      <div class="actions"><button class="lang" id="lang" type="button">RU</button><a class="github" href="https://github.com/pucun851" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      <div class="actions"><button class="mobile-toggle" id="mobileToggle" type="button" aria-expanded="false" aria-controls="mainNav"><svg class="icon"><use href="#i-menu"/></svg><span data-en="Menu" data-ru="Меню">Menu</span></button><button class="lang" id="lang" type="button" aria-label="Switch to Russian">RU</button><a class="github" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><svg class="icon icon-sm"><use href="#i-github"/></svg>GitHub</a></div>
     </header>
     <main id="top">
       <section class="hero">
         <div>
-          <div class="eyebrow"><span class="online"></span><b>INDEPENDENT DEVELOPER</b> · UKRAINE</div>
-          <h1 data-en-html="Turning ideas<br>into <em>useful</em><br>software." data-ru-html="Превращаю идеи<br>в <em>полезный</em><br>софт.">Turning ideas<br>into <em>useful</em><br>software.</h1>
-          <p class="lead" data-en="I explore how software works and build practical tools, desktop applications, automations and clean interfaces. I learn by experimenting, debugging and improving real projects." data-ru="Изучаю, как устроено программное обеспечение, и создаю практичные инструменты, desktop-приложения, автоматизацию и понятные интерфейсы. Учусь через эксперименты, отладку и развитие реальных проектов.">I explore how software works and build practical tools, desktop applications, automations and clean interfaces. I learn by experimenting, debugging and improving real projects.</p>
-          <div class="cta"><a class="button" href="#work"><span data-en="Explore projects" data-ru="Смотреть проекты">Explore projects</span> ↘</a><a class="quiet-link" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><span data-en="GitHub profile" data-ru="Профиль GitHub">GitHub profile</span> ↗</a></div>
-          <div class="meta">BASED IN UKRAINE · LEARN / BUILD / REFINE</div>
+          <div class="eyebrow"><span class="online"></span><b>DEVELOPER & BUILDER</b><span>·</span><span>UKRAINE</span></div>
+          <h1 data-en-html="Building things<br>that are <em>useful.</em>" data-ru-html="Создаю вещи,<br>которые <em>полезны.</em>">Building things<br>that are <em>useful.</em></h1>
+          <p class="lead" data-en="I work on software tools, desktop applications and automation. I enjoy understanding how things work, turning ideas into practical builds and improving them along the way." data-ru="Работаю над программными инструментами, desktop-приложениями и автоматизацией. Мне интересно разбираться, как всё устроено, превращать идеи в работающие решения и постепенно их улучшать.">I work on software tools, desktop applications and automation. I enjoy understanding how things work, turning ideas into practical builds and improving them along the way.</p>
+          <div class="cta"><a class="button" href="#work"><span data-en="Explore projects" data-ru="Смотреть проекты">Explore projects</span><svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a><a class="quiet-link" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><svg class="icon icon-sm"><use href="#i-github"/></svg><span data-en="GitHub profile" data-ru="Профиль GitHub">GitHub profile</span><svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></div>
+          <div class="meta">BASED IN UKRAINE <span>·</span> LEARN / BUILD / REFINE</div>
         </div>
-        <div class="terminal-wrap" aria-label="Code-inspired illustration">
-          <div class="orbit"></div><div class="orbit two"></div>
-          <div class="terminal">
-            <div class="term-head"><div class="dots"><i></i><i></i><i></i></div><span>workspace / overview</span><span>···</span></div>
-            <div class="term-body">
-              <div><span class="muted-code">const</span> <span class="red-code">developer</span> = {</div>
-              <div class="indent"><span class="muted-code">focus</span>: <span class="green-code">"building useful things"</span>,</div>
-              <div class="indent"><span class="muted-code">mindset</span>: <span class="green-code">"learn · build · refine"</span>,</div>
-              <div class="indent"><span class="muted-code">status</span>: <span class="red-code">"always iterating"</span></div>
-              <div>};</div><br>
-              <div><span class="muted-code">function</span> <span class="red-code">makeItReal</span>() {</div>
-              <div class="indent"><span class="muted-code">return</span> <span class="green-code">"ship something meaningful"</span>;</div>
-              <div>}</div>
-              <div class="term-prompt"><i></i><span data-en="ready for the next build" data-ru="готов к следующей задаче">ready for the next build</span></div>
+        <div class="hero-visual" aria-label="A simple map of the development workflow">
+          <div class="workspace">
+            <div class="workspace-head"><div class="window-controls"><i></i><i></i><i></i></div><span class="workspace-caption">WORKSPACE / OVERVIEW</span><span class="workspace-caption">01 — 03</span></div>
+            <div class="workspace-body">
+              <div class="workspace-kicker"><span>HOW I APPROACH A BUILD</span><span class="live-tag">IN PROGRESS</span></div>
+              <div class="flow">
+                <div class="flow-node"><div class="node-top"><svg class="icon"><use href="#i-layers"/></svg><span class="node-number">01</span></div><strong data-en="Understand" data-ru="Разобраться">Understand</strong><small>DEFINE THE PROBLEM</small></div>
+                <div class="flow-connector"><svg class="icon"><use href="#i-arrow-right"/></svg></div>
+                <div class="flow-node"><div class="node-top"><svg class="icon"><use href="#i-code"/></svg><span class="node-number">02</span></div><strong data-en="Build" data-ru="Создать">Build</strong><small>MAKE IT WORK</small></div>
+                <div class="flow-connector"><svg class="icon"><use href="#i-arrow-right"/></svg></div>
+                <div class="flow-node"><div class="node-top"><svg class="icon"><use href="#i-terminal"/></svg><span class="node-number">03</span></div><strong data-en="Refine" data-ru="Улучшить">Refine</strong><small>TEST & IMPROVE</small></div>
+              </div>
+              <div class="workspace-bottom"><span><b>APPROACH</b> / PRACTICAL ENGINEERING</span><span>ITERATE ↗</span></div>
             </div>
-            <div class="term-foot"><span><b>●</b> LOCAL WORKSPACE</span><span>UTF-8 · MAIN</span></div>
           </div>
-          <div class="float-chip chip-a">ENGINEERING<br><strong>WITH CURIOSITY</strong></div>
-          <div class="float-chip chip-b">IDEA → BUILD →<br><strong>IMPROVEMENT</strong></div>
+          <div class="visual-note">FOCUS <b>· USEFUL SOFTWARE</b></div>
         </div>
       </section>
-      <div class="stats reveal"><div><strong>01</strong><span>PUBLIC REPOSITORY</span></div><div><strong>05<span style="color:var(--red)">+</span></strong><span>PROJECTS & EXPERIMENTS</span></div><div><strong>10<span style="color:var(--red)">+</span></strong><span>LANGUAGES & TOOLS EXPLORED</span></div><div><strong>∞</strong><span>CURIOSITY IN PROGRESS</span></div></div>
 
       <section class="section" id="work">
-        <div class="section-head reveal"><div><div class="section-index">01 / SELECTED WORK</div><h2 class="section-title" data-en-html="Things I’m <em>building.</em>" data-ru-html="Что я <em>создаю.</em>">Things I’m <em>building.</em></h2></div><p data-en="A selection of public work, ongoing builds and technical experiments. Project status is stated honestly — concepts are not presented as released products." data-ru="Подборка открытых проектов, разработок и технических экспериментов. Статусы указаны честно: концепции не выдаются за готовые продукты.">A selection of public work, ongoing builds and technical experiments. Project status is stated honestly — concepts are not presented as released products.</p></div>
+        <div class="section-head reveal"><div><div class="section-index">01 / SELECTED WORK</div><h2 class="section-title" data-en-html="Projects & <em>experiments.</em>" data-ru-html="Проекты и <em>эксперименты.</em>">Projects & <em>experiments.</em></h2></div><p data-en="A selection of public work and ongoing builds. Each project is labelled by its actual stage — ideas are not presented as finished releases." data-ru="Подборка открытых проектов и разработок. У каждого указан реальный статус: идеи не выдаются за готовые релизы.">A selection of public work and ongoing builds. Each project is labelled by its actual stage — ideas are not presented as finished releases.</p></div>
         <div class="projects">
-          <article class="project featured reveal"><div class="project-art"><div class="mock-window"><div class="mock-head"><i></i><i></i><i></i></div><div class="mock-ui"><span></span><span></span><span></span><span class="chart"></span></div></div><span class="art-index">GITHUB WORKSPACE / 001</span></div><div class="project-info"><div class="project-top"><span>DEVELOPER TOOL</span><span class="status">PUBLIC REPOSITORY</span></div><h3>DevDock</h3><p data-en="A local-first GitHub workspace for browsing repositories, inspecting files, managing issues and pull requests, and handling everyday GitHub tasks from one dashboard." data-ru="Локальная рабочая среда для GitHub: просмотр репозиториев и файлов, работа с issues и pull requests, а также повседневные задачи в одной панели.">A local-first GitHub workspace for browsing repositories, inspecting files, managing issues and pull requests, and handling everyday GitHub tasks from one dashboard.</p><div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>GitHub API</span></div><a class="project-link" href="https://github.com/pucun851/github-devdock" target="_blank" rel="noreferrer"><span data-en="View repository" data-ru="Открыть репозиторий">View repository</span> ↗</a></div></article>
-          <article class="project reveal"><div class="project-art"><div class="art-symbol">N<i>/</i></div><span class="art-index">REVERSE ENGINEERING / 002</span></div><div class="project-info"><div class="project-top"><span>DESKTOP / ENGINEERING</span><span class="status plan">ARCHITECTURE</span></div><h3>NATIVE AI Studio</h3><p data-en="A planned Windows analysis workspace for static executable inspection, code discovery and AI-assisted explanations — without executing unknown files." data-ru="Планируемая среда анализа Windows-приложений: статическая проверка EXE, обнаружение кода и объяснения с помощью ИИ без запуска неизвестных файлов.">A planned Windows analysis workspace for static executable inspection, code discovery and AI-assisted explanations — without executing unknown files.</p><div class="tags"><span>Rust</span><span>C# / .NET</span><span>React</span><span>Tauri</span></div><div class="note">PRODUCT CONCEPT / ARCHITECTURE</div></div></article>
-          <article class="project reveal"><div class="project-art" style="background:#d9d2c5"><div class="art-paper"><small>NOTES / THOUGHTS</small><strong>Write<br>without<br><em>friction.</em></strong></div><span class="art-index">LOCAL-FIRST EDITOR / 003</span></div><div class="project-info"><div class="project-top"><span>PRODUCT / EDITOR</span><span class="status plan">CONCEPT</span></div><h3>SnapText</h3><p data-en="A lightweight writing environment planned for web and Windows desktop, with an editorial feel and local-first storage." data-ru="Лёгкая среда для письма, задуманная для Web и Windows Desktop, с редакционной эстетикой и локальным хранением данных.">A lightweight writing environment planned for web and Windows desktop, with an editorial feel and local-first storage.</p><div class="tags"><span>Web</span><span>Desktop</span><span>Local-first</span><span>UI / UX</span></div><div class="note">EARLY PRODUCT CONCEPT</div></div></article>
-          <article class="project reveal"><div class="project-art" style="background:radial-gradient(circle at center,#29414b,#10171b)"><div class="art-bot">BOT&nbsp; ↗</div><span class="art-index">AUTOMATION / 004</span></div><div class="project-info"><div class="project-top"><span>BOTS / AUTOMATION</span><span class="status plan">EXPERIMENTS</span></div><h3>Telegram tools</h3><p data-en="Bot experiments involving media handling, automated replies, moderation utilities and structured message workflows." data-ru="Эксперименты с ботами: обработка медиа, автоматические ответы, инструменты модерации и структурированные сценарии сообщений.">Bot experiments involving media handling, automated replies, moderation utilities and structured message workflows.</p><div class="tags"><span>Python</span><span>Aiogram</span><span>Telethon</span><span>SQLite</span></div><div class="note">SELECTED DEVELOPMENT EXPERIMENTS</div></div></article>
-          <article class="project reveal"><div class="project-art"><div class="art-orb"></div><span class="art-index">ANDROID / 005</span></div><div class="project-info"><div class="project-top"><span>MOBILE / 3D</span><span class="status plan">PROTOTYPE</span></div><h3>REALITY-3D-ANDROID</h3><p data-en="An Android project exploring a 3D mobile experience. Presented as an experimental build, not a released application." data-ru="Android-проект с исследованием 3D-взаимодействия на мобильных устройствах. Представлен как экспериментальная разработка, а не выпущенное приложение.">An Android project exploring a 3D mobile experience. Presented as an experimental build, not a released application.</p><div class="tags"><span>Android</span><span>3D</span><span>Mobile</span></div><div class="note">EXPERIMENTAL BUILD</div></div></article>
-          <a class="project reveal" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><div class="project-art" style="background:radial-gradient(circle at 75% 20%,#9a30252c,transparent 50%),#15181b;display:flex;flex-direction:column;gap:12px"><span style="font-size:48px;color:var(--red)">↗</span><b style="font-size:25px" data-en="Explore repositories" data-ru="Посмотреть репозитории">Explore repositories</b><span class="art-index">MORE ON GITHUB</span></div><div class="project-info"><span class="project-link">github.com/pucun851 ↗</span></div></a>
+          <article class="project featured reveal">
+            <div class="project-preview">
+              <div class="preview-toolbar"><span>DEVELOPMENT WORKSPACE</span><span class="mini-dots"><i></i><i></i><i></i></span></div>
+              <div class="devdock-ui"><div class="devdock-sidebar"><div class="side-brand">DE VDOCK</div><div class="side-line active"></div><div class="side-line"></div><div class="side-line"></div><div class="side-line"></div></div><div class="devdock-main"><div class="mock-title">Repositories</div><div class="mock-subtitle">Your workspace / Overview</div><div class="mock-stats"><div><b>08</b><span>REPOS</span></div><div><b>14</b><span>ISSUES</span></div><div><b>03</b><span>BRANCHES</span></div></div><div class="mock-table"><div class="mock-row"><b>github-devdock</b><span>TypeScript</span><span><i></i>Public</span></div><div class="mock-row"><b>portfolio</b><span>HTML</span><span><i></i>Public</span></div><div class="mock-row"><b>bot-tools</b><span>Python</span><span><i></i>Private</span></div></div></div></div>
+              <span class="preview-label">01 / GITHUB WORKSPACE</span>
+            </div>
+            <div class="project-info"><div class="project-top"><span>DEVELOPER TOOL</span><span class="status">PUBLIC REPOSITORY</span></div><h3>DevDock</h3><p data-en="A local-first GitHub workspace for browsing repositories, inspecting files and managing everyday repository workflows from one dashboard." data-ru="Локальная рабочая среда для GitHub: просмотр репозиториев и файлов, управление issues и pull requests и повседневные задачи в одной панели.">A local-first GitHub workspace for browsing repositories, inspecting files and managing everyday repository workflows from one dashboard.</p><div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>GitHub API</span></div><a class="project-link" href="https://github.com/pucun851/github-devdock" target="_blank" rel="noreferrer"><span data-en="View repository" data-ru="Открыть репозиторий">View repository</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-preview">
+              <div class="preview-toolbar"><span>STATIC ANALYSIS / EXE</span><span class="micro-label">NATIVE</span></div>
+              <div class="native-ui"><div class="native-main"><div class="native-heading">Assembly overview</div><div class="native-path">sample.exe / Modules / Core</div><div class="code-line"><b>class</b><em>Program</em> {</div><div class="code-line">&nbsp;&nbsp;static void Main()</div><div class="code-line">&nbsp;&nbsp;LoadModules();</div><div class="code-line">}</div></div><div class="native-panel"><div class="panel-title">RISK SUMMARY</div><div class="risk-meter"><i></i></div><div class="risk-copy">LOW / REVIEW</div><div class="panel-title" style="margin-top:15px">MODULES</div><div class="risk-copy">12 detected<br>03 references</div></div></div>
+              <span class="preview-label">02 / DESKTOP ANALYSIS</span>
+            </div>
+            <div class="project-info"><div class="project-top"><span>DESKTOP / ENGINEERING</span><span class="status plan">ARCHITECTURE</span></div><h3>NATIVE AI Studio</h3><p data-en="A planned Windows analysis workspace for static executable inspection, code discovery and AI-assisted explanations — without running unknown files." data-ru="Проектируемая среда анализа Windows-приложений: статическая проверка EXE, обнаружение кода и объяснения с помощью ИИ без запуска неизвестных файлов.">A planned Windows analysis workspace for static executable inspection, code discovery and AI-assisted explanations — without running unknown files.</p><div class="tags"><span>Rust</span><span>C# / .NET</span><span>React</span><span>Tauri</span></div><div class="project-note">PRODUCT CONCEPT / ARCHITECTURE</div></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-preview">
+              <div class="preview-toolbar"><span>LOCAL-FIRST EDITOR</span><span class="micro-label">SNAPTEXT</span></div>
+              <div class="snap-ui"><div class="snap-sidebar"><div class="snap-brand">SnapText</div><div class="snap-side-line active"></div><div class="snap-side-line"></div><div class="snap-side-line"></div><div class="snap-side-line"></div></div><div class="snap-page"><small>NOTES / 12 NOV 2026</small><strong>Ideas worth<br>keeping.</strong><p></p><p></p><p class="short"></p></div></div>
+              <span class="preview-label">03 / WRITING ENVIRONMENT</span>
+            </div>
+            <div class="project-info"><div class="project-top"><span>PRODUCT / EDITOR</span><span class="status plan">CONCEPT</span></div><h3>SnapText</h3><p data-en="A lightweight writing environment planned for web and Windows desktop, with an editorial feel and local-first storage." data-ru="Лёгкая среда для письма, задуманная для Web и Windows Desktop, с редакционной эстетикой и локальным хранением данных.">A lightweight writing environment planned for web and Windows desktop, with an editorial feel and local-first storage.</p><div class="tags"><span>Web</span><span>Desktop</span><span>Local-first</span><span>UI / UX</span></div><div class="project-note">EARLY PRODUCT CONCEPT</div></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-preview">
+              <div class="preview-toolbar"><span>MESSAGING AUTOMATION</span><span class="micro-label">BOT TOOLS</span></div>
+              <div class="telegram-ui"><div class="telegram-head"><span class="telegram-avatar"><svg class="icon icon-sm"><use href="#i-message"/></svg></span><b>Media assistant</b><span style="margin-left:auto;color:#82979a">ONLINE</span></div><div class="chat-body"><div class="bubble">Send a link to process.<small>BOT / 10:42</small></div><div class="bubble right">https://example.com/video<small>YOU / 10:43</small></div><div class="bubble">Link received. Preparing media…<small>BOT / 10:43</small></div></div></div>
+              <span class="preview-label">04 / AUTOMATION</span>
+            </div>
+            <div class="project-info"><div class="project-top"><span>BOTS / AUTOMATION</span><span class="status plan">EXPERIMENTS</span></div><h3>Telegram tools</h3><p data-en="Bot experiments involving media handling, automated replies, moderation utilities and structured message workflows." data-ru="Эксперименты с ботами: обработка медиа, автоматические ответы, инструменты модерации и структурированные сценарии сообщений.">Bot experiments involving media handling, automated replies, moderation utilities and structured message workflows.</p><div class="tags"><span>Python</span><span>Aiogram</span><span>Telethon</span><span>SQLite</span></div><div class="project-note">SELECTED DEVELOPMENT EXPERIMENTS</div></div>
+          </article>
+          <a class="more-card reveal" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><span class="more-left"><span class="more-icon"><svg class="icon"><use href="#i-github"/></svg></span><span><strong data-en="More work on GitHub" data-ru="Больше проектов на GitHub">More work on GitHub</strong><small data-en="Browse repositories and experiments" data-ru="Репозитории и эксперименты">Browse repositories and experiments</small></span></span><svg class="icon more-arrow"><use href="#i-arrow-up-right"/></svg></a>
         </div>
       </section>
 
-      <section class="about section" id="about">
-        <div class="about-art reveal"><small>UKRAINE / INDEPENDENT</small><strong>p<span>.</span></strong></div>
-        <div class="about-copy reveal"><div class="section-index">02 / ABOUT</div><h2 class="section-title" data-en-html="Curiosity is the <em>starting point.</em>" data-ru-html="Любопытство — <em>точка старта.</em>">Curiosity is the <em>starting point.</em></h2><p data-en="I’m an independent developer interested in how software works beneath the surface — from application architecture and desktop tooling to automation and interface design." data-ru="Я независимый разработчик. Мне интересно, как программы устроены изнутри: от архитектуры приложений и desktop-инструментов до автоматизации и дизайна интерфейсов.">I’m an independent developer interested in how software works beneath the surface — from application architecture and desktop tooling to automation and interface design.</p><p data-en="I learn by building: testing ideas, reading documentation, debugging what breaks and improving what already works. I value clear structure, practical performance and honest engineering." data-ru="Я учусь через практику: проверяю идеи, читаю документацию, разбираюсь с ошибками и улучшаю работающие решения. Ценю понятную архитектуру, производительность и честный инженерный подход.">I learn by building: testing ideas, reading documentation, debugging what breaks and improving what already works. I value clear structure, practical performance and honest engineering.</p><div class="principles"><div><span>01</span><b data-en="Understand the problem" data-ru="Понять задачу">Understand the problem</b></div><div><span>02</span><b data-en="Build with purpose" data-ru="Создавать осмысленно">Build with purpose</b></div><div><span>03</span><b data-en="Keep improving" data-ru="Постоянно улучшать">Keep improving</b></div></div></div>
+      <section class="section" id="about">
+        <div class="about-grid">
+          <div class="reveal"><div class="section-index">02 / ABOUT</div><h2 class="section-title" data-en-html="Curiosity.<br><em>Then craft.</em>" data-ru-html="Любопытство.<br><em>Затем мастерство.</em>">Curiosity.<br><em>Then craft.</em></h2><div class="about-panel" style="margin-top:26px"><div class="about-panel-head"><strong data-en="Working profile" data-ru="Профиль">Working profile</strong><span>PROFILE / 01</span></div><div class="about-row"><span>Focus</span><span>Software & tools</span></div><div class="about-row"><span>Location</span><span>Ukraine</span></div><div class="about-row"><span>Approach</span><span>Learn by building</span></div><div class="about-row"><span>GitHub</span><span>pucun851 ↗</span></div></div></div>
+          <div class="about-copy reveal"><p data-en="I’m interested in how software works beneath the surface — from application architecture and desktop tooling to automation and interface design." data-ru="Мне интересно, как программы устроены изнутри: от архитектуры приложений и desktop-инструментов до автоматизации и дизайна интерфейсов.">I’m interested in how software works beneath the surface — from application architecture and desktop tooling to automation and interface design.</p><p data-en="I learn by building: testing ideas, reading documentation, debugging what breaks and improving what already works. I value clear structure, practical performance and honest engineering." data-ru="Я учусь через практику: проверяю идеи, читаю документацию, разбираюсь с ошибками и улучшаю работающие решения. Ценю понятную архитектуру, производительность и честный инженерный подход.">I learn by building: testing ideas, reading documentation, debugging what breaks and improving what already works. I value clear structure, practical performance and honest engineering.</p><div class="principles"><div class="principle"><span>01 / THINK</span><b data-en="Understand the problem" data-ru="Понять задачу">Understand the problem</b></div><div class="principle"><span>02 / MAKE</span><b data-en="Build with purpose" data-ru="Создавать осмысленно">Build with purpose</b></div><div class="principle"><span>03 / IMPROVE</span><b data-en="Keep improving" data-ru="Постоянно улучшать">Keep improving</b></div></div></div>
+        </div>
       </section>
 
-      <section class="section" id="stack"><div class="section-head reveal"><div><div class="section-index">03 / TOOLKIT</div><h2 class="section-title" data-en-html="Tools of the <em>trade.</em>" data-ru-html="Инструменты <em>разработки.</em>">Tools of the <em>trade.</em></h2></div><p data-en="Technologies explored and used across projects. This list reflects hands-on exposure, not equal proficiency in every tool." data-ru="Технологии, которые изучались и использовались в проектах. Список отражает практический опыт знакомства, а не одинаковый уровень владения каждым инструментом.">Technologies explored and used across projects. This list reflects hands-on exposure, not equal proficiency in every tool.</p></div>
-        <div class="skills"><div class="skill-row reveal"><b>01 / LANGUAGES</b><div class="pills"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>C#</span><span>Rust</span><span>C++</span><span>C</span><span>Lua</span><span>Go</span><span>SQL</span></div></div><div class="skill-row reveal"><b>02 / FRAMEWORKS</b><div class="pills"><span>React</span><span>Vite</span><span>Tauri</span><span>.NET</span><span>Aiogram</span><span>Telethon</span><span>Android</span></div></div><div class="skill-row reveal"><b>03 / DATA & TOOLS</b><div class="pills"><span>SQLite</span><span>PostgreSQL</span><span>Git</span><span>GitHub</span><span>Node.js</span><span>VS Code</span></div></div></div>
+      <section class="section" id="stack">
+        <div class="section-head reveal"><div><div class="section-index">03 / TOOLKIT</div><h2 class="section-title" data-en-html="Tools of the <em>trade.</em>" data-ru-html="Инструменты <em>разработки.</em>">Tools of the <em>trade.</em></h2></div><p data-en="Technologies explored and used across projects. This list reflects practical exposure, not equal proficiency in every tool." data-ru="Технологии, которые изучались и использовались в проектах. Список отражает практический опыт знакомства, а не одинаковый уровень владения каждым инструментом.">Technologies explored and used across projects. This list reflects practical exposure, not equal proficiency in every tool.</p></div>
+        <div class="skills"><div class="skill-row reveal"><strong>01 / LANGUAGES</strong><div class="pills"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>C#</span><span>Rust</span><span>C++</span><span>C</span><span>Lua</span><span>Go</span><span>SQL</span></div></div><div class="skill-row reveal"><strong>02 / FRAMEWORKS</strong><div class="pills"><span>React</span><span>Vite</span><span>Tauri</span><span>.NET</span><span>Aiogram</span><span>Telethon</span><span>Android</span></div></div><div class="skill-row reveal"><strong>03 / DATA & TOOLS</strong><div class="pills"><span>SQLite</span><span>PostgreSQL</span><span>Git</span><span>GitHub</span><span>Node.js</span><span>VS Code</span></div></div></div>
       </section>
-      <section class="contact" id="contact"><div class="section-index">04 / GET IN TOUCH</div><h2 data-en-html="Have an idea?<br>Let’s <em>build it.</em>" data-ru-html="Есть идея?<br>Давай <em>создадим.</em>">Have an idea?<br>Let’s <em>build it.</em></h2><p data-en="Open to learning opportunities, thoughtful conversations and collaborations around useful software." data-ru="Открыт к возможностям для обучения, содержательному общению и сотрудничеству в создании полезных программ.">Open to learning opportunities, thoughtful conversations and collaborations around useful software.</p><a class="button" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><span data-en="Connect on GitHub" data-ru="Связаться через GitHub">Connect on GitHub</span> ↗</a></section>
+
+      <section class="contact" id="contact"><div><div class="section-index">04 / GET IN TOUCH</div><h2 data-en-html="Have an idea?<br>Let’s <em>build it.</em>" data-ru-html="Есть идея?<br>Давай <em>создадим.</em>">Have an idea?<br>Let’s <em>build it.</em></h2><p data-en="Open to learning opportunities, thoughtful conversations and collaborations around useful software." data-ru="Открыт к возможностям для обучения, содержательному общению и сотрудничеству в создании полезных программ.">Open to learning opportunities, thoughtful conversations and collaborations around useful software.</p></div><a class="button" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><svg class="icon"><use href="#i-github"/></svg><span data-en="Connect on GitHub" data-ru="Связаться через GitHub">Connect on GitHub</span><svg class="icon icon-sm"><use href="#i-arrow-up-right"/></svg></a></section>
     </main>
-    <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">p<i>.</i></span><span>PUCUN851</span></a><span>© <span id="year"></span> PUCUN851 · BUILT WITH CURIOSITY</span><a href="#top">BACK TO TOP ↑</a></footer>
+    <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">p<span>.</span></span><span>PUCUN851</span></a><span>© <span id="year"></span> PUCUN851 · BUILT WITH CURIOSITY</span><a href="#top" data-en="BACK TO TOP ↑" data-ru="НАВЕРХ ↑">BACK TO TOP ↑</a></footer>
   </div>
   <script>
     const langButton=document.getElementById("lang");
     let language="en";
-    function setLanguage(next){language=next;document.documentElement.lang=next;document.querySelectorAll("[data-en],[data-ru]").forEach(el=>{const value=el.dataset[next];if(value!==undefined)el.textContent=value});document.querySelectorAll("[data-en-html],[data-ru-html]").forEach(el=>{const value=el.dataset[next+"Html"];if(value!==undefined)el.innerHTML=value});langButton.textContent=next==="en"?"RU":"EN";langButton.setAttribute("aria-label",next==="en"?"Switch to Russian":"Switch to English")}
+    function setLanguage(next){
+      language=next;
+      document.documentElement.lang=next;
+      document.querySelectorAll("[data-en],[data-ru]").forEach(el=>{const value=el.dataset[next];if(value!==undefined)el.textContent=value});
+      document.querySelectorAll("[data-en-html],[data-ru-html]").forEach(el=>{const value=el.dataset[next+"Html"];if(value!==undefined)el.innerHTML=value});
+      langButton.textContent=next==="en"?"RU":"EN";
+      langButton.setAttribute("aria-label",next==="en"?"Switch to Russian":"Switch to English");
+    }
     langButton.addEventListener("click",()=>setLanguage(language==="en"?"ru":"en"));
-    const mobileToggle=document.getElementById("mobileToggle");const mainNav=document.getElementById("mainNav");
+    const mobileToggle=document.getElementById("mobileToggle");
+    const mainNav=document.getElementById("mainNav");
     mobileToggle.addEventListener("click",()=>{const open=mainNav.classList.toggle("open");mobileToggle.setAttribute("aria-expanded",String(open))});
     mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mainNav.classList.remove("open");mobileToggle.setAttribute("aria-expanded","false")}));
     document.getElementById("year").textContent=new Date().getFullYear();
-    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target)}}),{threshold:.12});
-    document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+    if("IntersectionObserver" in window){
+      const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target)}}),{threshold:.1});
+      document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+    }else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("show"))}
   </script>
 </body>
 </html>

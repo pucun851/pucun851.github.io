@@ -1,6 +1,0 @@
-/* Full-screen procedural background. Keep page content above it. */
-.space{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
-.space canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.space-vignette{position:absolute;inset:0;z-index:1;pointer-events:none}
-.grain{z-index:2;pointer-events:none}
-.page{position:relative;z-index:3}

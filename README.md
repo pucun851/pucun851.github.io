@@ -1,38 +1,15 @@
-# pucun851 — Digital Playground
+# zloo · Personal Space
 
-Live website: **https://pucun851.github.io/**
-
-A responsive bilingual (English/Russian) developer portfolio with a liquid-glass visual language.
-
-## Interface
-
-- Astronomical space-photo background with animated stars and nebula overlays
-- Frosted glass cards, iridescent highlights and liquid sphere artwork
-- Cursor-reactive lightning drawn above the interface, branching sparks and a soft glow on desktop pointers
-- Subtle 3D card tilt and interactive hover lighting
-- Responsive project cards and compact mobile navigation
-- Reduced-motion support for visitors who prefer less animation
-- Lightweight vanilla HTML, CSS and JavaScript; no framework runtime
-
-## Projects shown
-
-- **DevDock** — public repository
-- **NATIVE AI Studio** — architecture / product concept
-- **SnapText** — early product concept
-- **Telegram tools** — development experiments
-
-Projects are labelled by their actual stage. The portfolio does not present concepts as finished releases.
-
-## Files
-
-- `index.html` — page structure and EN/RU content
-- `assets/styles.css` — visual system, glass effects and responsive layout
-- `assets/app.js` — language toggle, reveal effects, cursor lightning and card tilt
-- `assets/favicon.svg` — site icon
+A personal links page with a full-screen procedural Three.js starfield.
 
 ## Deployment
 
-GitHub Pages is deployed from `main` by the workflow in `.github/workflows/deploy.yml`.
+This repository is configured for GitHub Pages. Static files live in `index.html` and `assets/`.
 
+## Privacy
 
-Space background photograph: [Wallace Henry on Unsplash](https://unsplash.com/photos/colorful-nebula-with-stars-in-deep-space-cyh6FKiuZKY), used under the Unsplash License.
+The page does not read browser history, collect Discord activity, or send analytics. The Discord music/activity card is currently a manually maintained visual placeholder, not live presence. Do not add Discord bot tokens, OAuth client secrets, API keys, or private profile files to this public repository.
+
+For actual Discord presence, use a trusted backend with an official OAuth2/API integration. Never expose a bot token or client secret in frontend JavaScript. GitHub Pages is static hosting and cannot keep server-side secrets.
+
+The avatar image is intentionally not included. Add a profile image locally as `assets/avatar.jpg` only if you are comfortable making that image public.

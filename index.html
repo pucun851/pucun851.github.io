@@ -1,230 +1,54 @@
 <!doctype html>
-<!-- asset-version: liquid-space-20261211 -->
-<html lang="en">
+<html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a12">
-  <meta name="description" content="pucun851 — independent developer. Software, experiments and things built with curiosity.">
-  <meta property="og:title" content="pucun851 — Digital Playground">
-  <meta property="og:description" content="A developer portfolio with a liquid-glass interface.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#010204">
+  <meta name="description" content="zloo — личная страница и ссылки на социальные сети.">
+  <meta property="og:title" content="zloo">
+  <meta property="og:description" content="Моё маленькое место в интернете.">
   <meta property="og:type" content="website">
-  <title>pucun851 — Digital Playground</title>
-  <link rel="icon" href="assets/favicon.svg?v=liquid-space-20261211" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=liquid-space-20261211">
-  <script src="assets/app.js?v=liquid-space-20261211" defer></script>
+  <title>zloo</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/cosmos.css">
+  <script type="module" src="./assets/app.js"></script>
 </head>
 <body>
-  <div class="cosmos" aria-hidden="true">
-    <div class="nebula nebula-a"></div>
-    <div class="nebula nebula-b"></div>
-    <div class="nebula nebula-c"></div>
-    <div class="cosmos-grid"></div>
+  <div class="space" aria-hidden="true">
+    <canvas id="cosmos"></canvas>
+    <div class="space-vignette"></div>
+    <div class="grain"></div>
   </div>
-  <canvas id="fx-canvas" aria-hidden="true"></canvas>
-  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
-
-  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-7A5.4 5.4 0 0 0 19 4.7 5 5 0 0 0 18.9 1S17.7.7 15 2.5a13.2 13.2 0 0 0-7 0C5.3.7 4.1 1 4.1 1A5 5 0 0 0 4 4.7a5.4 5.4 0 0 0-1.4 3.7c0 5.5 3.2 6.7 6.2 7A3.4 3.4 0 0 0 8 18.1V22"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5m8 10h8"/></symbol>
-    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.7 7.1L21 12l-7.3 2.9L12 22l-1.7-7.1L3 12l7.3-2.9L12 2Z"/><path d="m19 2 .7 2.3L22 5l-2.3.7L19 8l-.7-2.3L16 5l2.3-.7L19 2Z"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
-  </svg>
-
-  <div class="site-shell">
-    <header class="topbar wrap">
-      <a class="brand" href="#top" aria-label="pucun851 home">
-        <span class="brand-symbol">p<span>.</span></span>
-        <span class="brand-copy">PUCUN851 <small>INDEPENDENT DEVELOPER</small></span>
-      </a>
-      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-        <a href="#work" data-en="Projects" data-ru="Проекты">Projects</a>
-        <a href="#about" data-en="About" data-ru="Обо мне">About</a>
-        <a href="#stack" data-en="Toolkit" data-ru="Технологии">Toolkit</a>
-        <a href="#contact" data-en="Contact" data-ru="Контакты">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <button class="menu-toggle glass-control" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
-          <svg class="icon"><use href="#i-menu"/></svg>
-        </button>
-        <button class="language-toggle glass-control" id="languageToggle" type="button" aria-label="Switch to Russian">RU</button>
-        <a class="github-link glass-control" href="https://github.com/pucun851" target="_blank" rel="noreferrer">
-          <svg class="icon"><use href="#i-github"/></svg><span>GitHub</span><svg class="icon icon-tiny"><use href="#i-diagonal"/></svg>
-        </a>
-      </div>
+  <main class="page">
+    <header class="profile">
+      <h1>zloo</h1>
+      <p class="location"><span aria-hidden="true">📍</span> Украина</p>
     </header>
-
-    <main id="top" class="wrap">
-      <section class="hero">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-pulse"></span><span data-en="INDEPENDENT DEVELOPER" data-ru="НЕЗАВИСИМЫЙ РАЗРАБОТЧИК">INDEPENDENT DEVELOPER</span><i></i><span>UKRAINE</span></div>
-          <h1 data-en-html="Ideas into<br><span class='gradient-text'>digital matter.</span>" data-ru-html="Идеи в<br><span class='gradient-text'>цифровую форму.</span>">Ideas into<br><span class="gradient-text">digital matter.</span></h1>
-          <p class="hero-lead" data-en="I design and build software tools, desktop apps and automations. Curious by default, practical by design." data-ru="Проектирую и создаю программные инструменты, desktop-приложения и автоматизацию. Любопытство по умолчанию, практичность в основе.">I design and build software tools, desktop apps and automations. Curious by default, practical by design.</p>
-          <div class="hero-actions">
-            <a class="primary-button" href="#work"><span data-en="Explore my work" data-ru="Смотреть проекты">Explore my work</span><svg class="icon"><use href="#i-arrow"/></svg></a>
-            <a class="text-button" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><svg class="icon"><use href="#i-github"/></svg><span data-en="GitHub profile" data-ru="Профиль GitHub">GitHub profile</span><svg class="icon icon-tiny"><use href="#i-diagonal"/></svg></a>
-          </div>
-          <div class="hero-footnote"><span>01</span><span data-en="SCROLL TO EXPLORE" data-ru="ЛИСТАЙ, ЧТОБЫ ПОСМОТРЕТЬ">SCROLL TO EXPLORE</span><div class="scroll-line"></div></div>
-        </div>
-
-        <div class="hero-art reveal" aria-label="Liquid glass 3D illustration">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="glass-sphere">
-            <div class="sphere-shine"></div>
-            <div class="sphere-core"></div>
-            <div class="sphere-rainbow"></div>
-          </div>
-          <div class="float-card float-card-top glass-panel" data-tilt>
-            <span class="float-icon"><svg class="icon"><use href="#i-code"/></svg></span>
-            <span><b>BUILD</b><small>Ideas → software</small></span>
-            <span class="float-card-dot"></span>
-          </div>
-          <div class="float-card float-card-bottom glass-panel" data-tilt>
-            <span class="float-icon violet"><svg class="icon"><use href="#i-spark"/></svg></span>
-            <span><b>EXPERIMENT</b><small>Learn by making</small></span>
-            <span class="float-card-dot"></span>
-          </div>
-          <div class="hero-coordinate">IDEAS <span>·</span> EXPERIMENTS <span>·</span> SOFTWARE</div>
-        </div>
-      </section>
-
-      <section class="quick-stats" aria-label="Portfolio summary">
-        <article class="stat-card glass-panel" data-tilt><span class="stat-icon"><svg class="icon"><use href="#i-layers"/></svg></span><strong>04</strong><small data-en="FEATURED PROJECTS" data-ru="ИЗБРАННЫХ ПРОЕКТА">FEATURED PROJECTS</small></article>
-        <article class="stat-card glass-panel" data-tilt><span class="stat-icon"><svg class="icon"><use href="#i-code"/></svg></span><strong>10<span>+</span></strong><small data-en="LANGUAGES & TOOLS EXPLORED" data-ru="ИЗУЧЕННЫХ ЯЗЫКОВ И ИНСТРУМЕНТОВ">LANGUAGES & TOOLS EXPLORED</small></article>
-        <article class="stat-card glass-panel" data-tilt><span class="stat-icon"><svg class="icon"><use href="#i-spark"/></svg></span><strong>∞</strong><small data-en="IDEAS IN PROGRESS" data-ru="ИДЕИ В РАБОТЕ">IDEAS IN PROGRESS</small></article>
-      </section>
-
-      <section class="section" id="work">
-        <div class="section-heading reveal">
-          <div><div class="section-kicker">01 / SELECTED WORK</div><h2 data-en-html="Made of <span class='gradient-text'>curiosity.</span>" data-ru-html="Создано из <span class='gradient-text'>любопытства.</span>">Made of <span class="gradient-text">curiosity.</span></h2></div>
-          <p data-en="A few things I’m building, exploring or shaping. Every card reflects the project’s actual stage." data-ru="Несколько проектов, которые я разрабатываю, исследую или проектирую. Статус каждой карточки соответствует реальному этапу.">A few things I’m building, exploring or shaping. Every card reflects the project’s actual stage.</p>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card project-featured glass-panel reveal" data-tilt>
-            <div class="project-visual devdock-visual">
-              <div class="visual-topline"><span>DEVELOPMENT WORKSPACE</span><span class="visual-pill">01 / 04</span></div>
-              <div class="app-window devdock-window">
-                <div class="app-sidebar"><div class="app-brand-mini">D<span>.</span></div><i class="active"></i><i></i><i></i><i></i></div>
-                <div class="app-content">
-                  <div class="app-toolbar"><b>Repositories</b><span>⌕ &nbsp; Filter</span></div>
-                  <div class="app-subline">Your workspace / Overview</div>
-                  <div class="repo-metrics"><div><b>08</b><small>REPOS</small></div><div><b>14</b><small>ISSUES</small></div><div><b>03</b><small>BRANCHES</small></div></div>
-                  <div class="repo-table"><div><b>github-devdock</b><span>TypeScript</span><i>Public</i></div><div><b>portfolio</b><span>HTML</span><i>Public</i></div><div><b>bot-tools</b><span>Python</span><i>Private</i></div></div>
-                </div>
-              </div>
-              <div class="visual-gloss"></div>
-              <span class="visual-caption">A LOCAL-FIRST GITHUB WORKSPACE</span>
-            </div>
-            <div class="project-details">
-              <div class="project-meta"><span>DEVELOPER TOOL</span><span class="project-status status-live"><i></i> PUBLIC REPOSITORY</span></div>
-              <div class="project-title-row"><h3>DevDock</h3><span class="project-number">01</span></div>
-              <p data-en="A desktop workspace for browsing repositories, inspecting files and managing everyday GitHub workflows from one place." data-ru="Рабочая среда для просмотра репозиториев и файлов, а также управления повседневными процессами GitHub в одном месте.">A desktop workspace for browsing repositories, inspecting files and managing everyday GitHub workflows from one place.</p>
-              <div class="tag-row"><span>React</span><span>TypeScript</span><span>Vite</span><span>GitHub API</span></div>
-              <a class="project-action" href="https://github.com/pucun851/github-devdock" target="_blank" rel="noreferrer"><span data-en="View repository" data-ru="Открыть репозиторий">View repository</span><svg class="icon"><use href="#i-diagonal"/></svg></a>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel reveal" data-tilt>
-            <div class="project-visual native-visual">
-              <div class="visual-topline"><span>STATIC ANALYSIS / EXE</span><span class="visual-pill">02 / 04</span></div>
-              <div class="native-window">
-                <div class="native-head"><span>◈</span> Assembly explorer <small>sample.exe</small></div>
-                <div class="native-layout"><div class="native-tree"><i></i><i></i><i></i><i></i><i></i></div><div class="native-code"><b>namespace</b> Core;<br><br><em>public class</em> Program<br>{<br>&nbsp;&nbsp;static void Main()<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;LoadModules();<br>&nbsp;&nbsp;}<br>}</div><div class="native-inspector"><small>MODULES</small><b>12</b><small>REFERENCES</small><b>03</b></div></div>
-              </div>
-              <div class="visual-gloss"></div><span class="visual-caption">STATIC FIRST. UNDERSTAND BEFORE RUNNING.</span>
-            </div>
-            <div class="project-details">
-              <div class="project-meta"><span>DESKTOP / ENGINEERING</span><span class="project-status status-plan"><i></i> ARCHITECTURE</span></div>
-              <div class="project-title-row"><h3>NATIVE AI Studio</h3><span class="project-number">02</span></div>
-              <p data-en="A planned Windows analysis workspace for static executable inspection, code discovery and AI-assisted explanations." data-ru="Проектируемая среда анализа Windows-приложений: статическая проверка EXE, обнаружение кода и объяснения с помощью ИИ.">A planned Windows analysis workspace for static executable inspection, code discovery and AI-assisted explanations.</p>
-              <div class="tag-row"><span>Rust</span><span>C# / .NET</span><span>React</span><span>Tauri</span></div>
-              <div class="project-action project-note" data-en="PRODUCT CONCEPT / ARCHITECTURE" data-ru="КОНЦЕПЦИЯ / АРХИТЕКТУРА">PRODUCT CONCEPT / ARCHITECTURE</div>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel reveal" data-tilt>
-            <div class="project-visual snap-visual">
-              <div class="visual-topline"><span>LOCAL-FIRST EDITOR</span><span class="visual-pill">03 / 04</span></div>
-              <div class="editor-window">
-                <div class="editor-rail"><span>S</span><i class="selected"></i><i></i><i></i></div>
-                <div class="editor-page"><div class="editor-page-meta">NOTES / 12 NOV 2026</div><h4>Ideas worth<br>keeping<span>.</span></h4><div class="editor-line wide"></div><div class="editor-line"></div><div class="editor-line short"></div><div class="editor-highlight">A quiet place for focused work.</div></div>
-              </div>
-              <div class="visual-gloss"></div><span class="visual-caption">A CALMER SPACE TO THINK & WRITE</span>
-            </div>
-            <div class="project-details">
-              <div class="project-meta"><span>PRODUCT / EDITOR</span><span class="project-status status-plan"><i></i> CONCEPT</span></div>
-              <div class="project-title-row"><h3>SnapText</h3><span class="project-number">03</span></div>
-              <p data-en="A lightweight writing environment planned for web and Windows desktop, with an editorial feel and local-first storage." data-ru="Лёгкая среда для письма, задуманная для Web и Windows Desktop, с редакционной эстетикой и локальным хранением данных.">A lightweight writing environment planned for web and Windows desktop, with an editorial feel and local-first storage.</p>
-              <div class="tag-row"><span>Web</span><span>Desktop</span><span>Local-first</span><span>UI / UX</span></div>
-              <div class="project-action project-note" data-en="EARLY PRODUCT CONCEPT" data-ru="РАННЯЯ КОНЦЕПЦИЯ ПРОДУКТА">EARLY PRODUCT CONCEPT</div>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel reveal" data-tilt>
-            <div class="project-visual telegram-visual">
-              <div class="visual-topline"><span>MESSAGING AUTOMATION</span><span class="visual-pill">04 / 04</span></div>
-              <div class="chat-window">
-                <div class="chat-header"><span class="chat-avatar"><svg class="icon"><use href="#i-message"/></svg></span><b>Media assistant</b><i>ONLINE</i></div>
-                <div class="chat-messages"><div class="chat-bubble">Send a link to process.<small>BOT / 10:42</small></div><div class="chat-bubble user-bubble">https://example.com/video<small>YOU / 10:43</small></div><div class="chat-bubble">Link received. Preparing media…<small>BOT / 10:43</small></div></div>
-              </div>
-              <div class="visual-gloss"></div><span class="visual-caption">SMALL TOOLS. USEFUL AUTOMATION.</span>
-            </div>
-            <div class="project-details">
-              <div class="project-meta"><span>BOTS / AUTOMATION</span><span class="project-status status-lab"><i></i> EXPERIMENTS</span></div>
-              <div class="project-title-row"><h3>Telegram tools</h3><span class="project-number">04</span></div>
-              <p data-en="Bot experiments involving media handling, automated replies, moderation utilities and structured message workflows." data-ru="Эксперименты с ботами: обработка медиа, автоматические ответы, инструменты модерации и структурированные сценарии сообщений.">Bot experiments involving media handling, automated replies, moderation utilities and structured message workflows.</p>
-              <div class="tag-row"><span>Python</span><span>Aiogram</span><span>Telethon</span><span>SQLite</span></div>
-              <div class="project-action project-note" data-en="SELECTED DEVELOPMENT EXPERIMENTS" data-ru="ИЗБРАННЫЕ ЭКСПЕРИМЕНТЫ">SELECTED DEVELOPMENT EXPERIMENTS</div>
-            </div>
-          </article>
-        </div>
-        <a class="all-projects glass-panel reveal" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><span class="all-projects-icon"><svg class="icon"><use href="#i-github"/></svg></span><span><b data-en="There’s more in the lab" data-ru="В лаборатории есть ещё">There’s more in the lab</b><small data-en="Browse all repositories and experiments" data-ru="Все репозитории и эксперименты">Browse all repositories and experiments</small></span><svg class="icon all-arrow"><use href="#i-diagonal"/></svg></a>
-      </section>
-
-      <section class="section about-section" id="about">
-        <div class="section-heading reveal"><div><div class="section-kicker">02 / ABOUT</div><h2 data-en-html="Curious by nature.<br><span class='gradient-text'>Builder by choice.</span>" data-ru-html="Любопытный по природе.<br><span class='gradient-text'>Создатель по выбору.</span>">Curious by nature.<br><span class="gradient-text">Builder by choice.</span></h2></div><p data-en="I like understanding how things work — then making them a little better." data-ru="Мне нравится разбираться, как всё устроено, а затем делать это немного лучше.">I like understanding how things work — then making them a little better.</p></div>
-        <div class="about-grid">
-          <article class="about-card glass-panel reveal" data-tilt>
-            <div class="about-card-top"><span class="about-orb"></span><span class="mini-label">A LITTLE ABOUT ME</span></div>
-            <p data-en="I’m an independent developer interested in software architecture, desktop tooling, automation and interface design. I learn by building: testing ideas, reading documentation, debugging and refining real projects." data-ru="Я независимый разработчик, которому интересны архитектура ПО, desktop-инструменты, автоматизация и дизайн интерфейсов. Учусь через практику: проверяю идеи, читаю документацию, отлаживаю и улучшаю реальные проекты.">I’m an independent developer interested in software architecture, desktop tooling, automation and interface design. I learn by building: testing ideas, reading documentation, debugging and refining real projects.</p>
-            <div class="about-bottom"><span>BASED IN UKRAINE</span><span>ALWAYS LEARNING <i>✳</i></span></div>
-          </article>
-          <div class="principle-grid">
-            <article class="principle-card glass-panel reveal" data-tilt><span class="principle-num">01</span><svg class="icon"><use href="#i-layers"/></svg><b data-en="Think in systems" data-ru="Думать системно">Think in systems</b><small data-en="Understand the whole, not just the surface." data-ru="Понимать целое, а не только поверхность.">Understand the whole, not just the surface.</small></article>
-            <article class="principle-card glass-panel reveal" data-tilt><span class="principle-num">02</span><svg class="icon"><use href="#i-code"/></svg><b data-en="Build with purpose" data-ru="Создавать с целью">Build with purpose</b><small data-en="Useful beats complicated for no reason." data-ru="Польза важнее сложности ради сложности.">Useful beats complicated for no reason.</small></article>
-            <article class="principle-card glass-panel reveal" data-tilt><span class="principle-num">03</span><svg class="icon"><use href="#i-spark"/></svg><b data-en="Keep exploring" data-ru="Продолжать исследовать">Keep exploring</b><small data-en="Experiment, learn, improve, repeat." data-ru="Экспериментировать, учиться, улучшать, повторять.">Experiment, learn, improve, repeat.</small></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section toolkit-section" id="stack">
-        <div class="section-heading reveal"><div><div class="section-kicker">03 / TOOLKIT</div><h2 data-en-html="Things I <span class='gradient-text'>work with.</span>" data-ru-html="С чем я <span class='gradient-text'>работаю.</span>">Things I <span class="gradient-text">work with.</span></h2></div><p data-en="Technologies explored and used across projects. Exposure and proficiency vary by tool." data-ru="Технологии, которые изучались и использовались в проектах. Уровень практики с разными инструментами отличается.">Technologies explored and used across projects. Exposure and proficiency vary by tool.</p></div>
-        <div class="toolkit-card glass-panel reveal">
-          <div class="toolkit-row"><div class="toolkit-label"><span>01</span><b>LANGUAGES</b></div><div class="tool-pills"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>C#</span><span>Rust</span><span>C++</span><span>C</span><span>Lua</span><span>Go</span><span>SQL</span></div></div>
-          <div class="toolkit-row"><div class="toolkit-label"><span>02</span><b>FRAMEWORKS</b></div><div class="tool-pills"><span>React</span><span>Vite</span><span>Tauri</span><span>.NET</span><span>Aiogram</span><span>Telethon</span></div></div>
-          <div class="toolkit-row"><div class="toolkit-label"><span>03</span><b>DATA & TOOLS</b></div><div class="tool-pills"><span>SQLite</span><span>PostgreSQL</span><span>Git</span><span>GitHub</span><span>Node.js</span><span>VS Code</span></div></div>
-        </div>
-      </section>
-
-      <section class="contact-section reveal" id="contact">
-        <div class="contact-glow"></div>
-        <div class="contact-copy"><div class="section-kicker">04 / OPEN CHANNEL</div><h2 data-en-html="Have a good<br><span class='gradient-text'>idea?</span>" data-ru-html="Есть хорошая<br><span class='gradient-text'>идея?</span>">Have a good<br><span class="gradient-text">idea?</span></h2><p data-en="I’m open to learning opportunities, thoughtful conversations and collaborations around useful software." data-ru="Открыт к возможностям для обучения, содержательному общению и сотрудничеству в создании полезных программ.">I’m open to learning opportunities, thoughtful conversations and collaborations around useful software.</p></div>
-        <a class="contact-button" href="https://github.com/pucun851" target="_blank" rel="noreferrer"><svg class="icon"><use href="#i-github"/></svg><span data-en="Find me on GitHub" data-ru="Найти меня на GitHub">Find me on GitHub</span><svg class="icon"><use href="#i-diagonal"/></svg></a>
-      </section>
-    </main>
-
-    <footer class="footer wrap"><a class="brand footer-brand" href="#top"><span class="brand-symbol">p<span>.</span></span><span class="brand-copy">PUCUN851 <small>© <span id="year"></span></small></span></a><span class="footer-note">DESIGNED IN CURIOSITY <i>✳</i> BUILT WITH INTENT <small>SPACE PHOTO: WALLACE HENRY / UNSPLASH</small></span><a href="#top" class="back-top" data-en="BACK TO TOP ↑" data-ru="НАВЕРХ ↑">BACK TO TOP ↑</a></footer>
-  </div>
+    <section class="now-card" aria-label="Музыкальный статус">
+      <div class="avatar-wrap">
+        <img class="avatar" src="./assets/avatar.jpg" alt="Аватар профиля" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+        <span class="avatar-fallback" hidden>z</span>
+        <span class="avatar-status" aria-hidden="true"></span>
+      </div>
+      <div class="now-copy">
+        <div class="now-title"><strong>panchez1</strong><span class="tag">⚡ C#</span><span class="verified" aria-hidden="true">◆</span></div>
+        <p>Listening to SoundCloud</p>
+        <small>Антидепрессант (prod. By Vessels)</small>
+      </div>
+      <div class="track-art" aria-hidden="true"></div>
+    </section>
+    <p class="status-note">Статус указан вручную · Discord не подключён</p>
+    <nav class="socials" aria-label="Социальные сети">
+      <a class="social-link" href="https://t.me/panchezadapter/4" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24"><path d="M21.6 4.2 18.3 20c-.25 1.12-.92 1.4-1.86.88l-5.13-3.78-2.48 2.39c-.28.28-.52.52-1.06.52l.38-5.25 9.55-8.62c.42-.38-.09-.59-.65-.21L5.25 13.3.2 11.72c-1.1-.35-1.12-1.1.23-1.62L20.2 2.46c.92-.34 1.73.22 1.4 1.74Z"/></svg></a>
+      <a class="social-link" href="https://www.roblox.com/users/1454050019/profile" target="_blank" rel="noopener noreferrer" aria-label="Roblox" title="Roblox"><svg viewBox="0 0 24 24"><path d="M5.2 1.7 22.3 5 18.8 22.3 1.7 18.8 5.2 1.7Zm5.2 7.1-1 5.2 5.2 1 1-5.2-5.2-1Z" fill-rule="evenodd"/></svg></a>
+      <a class="social-link" href="https://discord.com/users/940567555536453632" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24"><path d="M19.7 5.1A18 18 0 0 0 15.2 3.7l-.56 1.15a16.6 16.6 0 0 0-5.27 0L8.8 3.7a18 18 0 0 0-4.5 1.4C1.45 9.3.68 13.4 1.06 17.4a18.2 18.2 0 0 0 5.52 2.8l1.2-1.95c-.66-.24-1.29-.55-1.88-.91l.46-.36c3.63 1.68 7.56 1.68 11.15 0l.47.36c-.6.36-1.23.67-1.89.91l1.2 1.95a18.1 18.1 0 0 0 5.52-2.8c.45-4.64-.77-8.7-3.11-12.3ZM8.7 14.9c-1.1 0-2-.99-2-2.2s.88-2.2 2-2.2 2.02.99 2 2.2c0 1.21-.88 2.2-2 2.2Zm6.6 0c-1.1 0-2-.99-2-2.2s.88-2.2 2-2.2 2.02.99 2 2.2c0 1.21-.88 2.2-2 2.2Z"/></svg></a>
+      <a class="social-link" href="https://www.tiktok.com/@artemkuni_f6" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.7v13.1a3.1 3.1 0 1 1-2.7-3.08V8.3a6.8 6.8 0 1 0 6.4 6.8V8.4a9.1 9.1 0 0 0 5.2 1.65V6.4c-2.8-.12-5.05-1.8-5.2-4.4Z"/></svg></a>
+      <a class="social-link" href="https://open.spotify.com/user/312gqoty5lzanffteqycjgixei" target="_blank" rel="noopener noreferrer" aria-label="Spotify" title="Spotify"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.58 14.43a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.1-10.55-1.15a.75.75 0 1 1-.33-1.46c4.58-1.05 8.5-.6 11.66 1.33.35.22.46.68.25 1.03Zm1.35-3a.94.94 0 0 1-1.3.31c-3.23-1.99-8.16-2.56-11.98-1.4a.94.94 0 1 1-.55-1.8c4.37-1.32 9.8-.68 13.52 1.6.44.27.58.85.31 1.29Zm.12-3.12c-3.88-2.3-10.28-2.51-13.99-1.4a1.13 1.13 0 1 1-.65-2.16c4.26-1.29 11.35-1.04 15.83 1.62a1.13 1.13 0 0 1-1.19 1.94Z"/></svg></a>
+      <a class="social-link" href="https://twitch.tv/invizeseven" target="_blank" rel="noopener noreferrer" aria-label="Twitch" title="Twitch"><svg viewBox="0 0 24 24"><path d="M4 2 2.5 5.5V20h5v2h3l2-2h4l5-5V2H4Zm15 12-3 3h-5l-2 2v-2H5V4h14v10Zm-7-7h2v5h-2V7Zm5 0h2v5h-2V7Z"/></svg></a>
+      <a class="social-link" href="https://pinterest.com/artemseven05" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.02-.78 0-1.72.2-2.57l1.3-5.5s-.33-.65-.33-1.6c0-1.5.87-2.62 1.95-2.62.92 0 1.36.69 1.36 1.52 0 .93-.59 2.33-.9 3.63-.26 1.08.54 1.96 1.6 1.96 1.92 0 3.4-2.03 3.4-4.96 0-2.6-1.87-4.42-4.55-4.42-3.1 0-4.93 2.32-4.93 4.72 0 .94.36 1.95.81 2.5.09.11.1.2.07.31l-.3 1.2c-.05.19-.16.23-.36.14-1.35-.63-2.2-2.6-2.2-4.18 0-3.4 2.47-6.52 7.12-6.52 3.74 0 6.65 2.67 6.65 6.24 0 3.72-2.35 6.72-5.61 6.72-1.1 0-2.14-.57-2.5-1.24l-.68 2.6c-.24.9-.9 2.04-1.34 2.74A10 10 0 1 0 12 2Z"/></svg></a>
+      <a class="social-link" href="mailto:zlatocka818@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 7.2L3.5 7h17L12 12.2ZM3 17V8.5l9 5.3 9-5.3V17H3Z"/></svg></a>
+      <a class="social-link" href="https://t.me/ARESTOVON_ZA_CKAM" target="_blank" rel="noopener noreferrer" aria-label="Telegram channel" title="Telegram channel"><svg viewBox="0 0 24 24"><path d="M21.6 4.2 18.3 20c-.25 1.12-.92 1.4-1.86.88l-5.13-3.78-2.48 2.39c-.28.28-.52.52-1.06.52l.38-5.25 9.55-8.62c.42-.38-.09-.59-.65-.21L5.25 13.3.2 11.72c-1.1-.35-1.12-1.1.23-1.62L20.2 2.46c.92-.34 1.73.22 1.4 1.74Z"/></svg></a>
+    </nav>
+  </main>
 </body>
 </html>
